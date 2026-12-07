@@ -10,6 +10,7 @@ import charities from "@/content/data/charities.json";
 export default function Home() {
   const latest = getPosts().slice(0, 4).map(toCard);
   const upcoming = getUpcoming(3);
+  const nextMeeting = upcoming.find((e) => /meeting/i.test(e.title));
 
   return (
     <main>
@@ -35,12 +36,10 @@ export default function Home() {
         <div className="meet">
           <span className="rubric rubric-red">Next meeting</span>
           <b>
-            {upcoming.find((e) => /meeting/i.test(e.title))
-              ? formatEventDate(upcoming.find((e) => /meeting/i.test(e.title))!.date).full
-              : "The second Thursday of every month"}
+            {nextMeeting ? formatEventDate(nextMeeting.date).full : "The second Thursday of every month"}
           </b>
           <span>
-            {LODGE.meetTime}. {LODGE.address}. Visiting Knights are always welcome; call ahead and we will look for you.
+            {nextMeeting?.times ?? LODGE.meetTime}. {LODGE.address}. Visiting Knights are always welcome; call ahead and we will look for you.
           </span>
         </div>
 

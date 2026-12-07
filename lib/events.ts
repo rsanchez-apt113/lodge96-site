@@ -19,6 +19,7 @@ export type LodgeEvent = {
   description?: string;
   public: boolean; // can a stranger walk in?
   regular?: boolean; // generated from the standing schedule
+  times?: string; // a one-line schedule when the night differs from the usual, e.g. "Meeting at 6:00, dinner afterwards at 7:00"
 };
 
 const FILE = path.join(process.cwd(), "content", "data", "events.json");

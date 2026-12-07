@@ -42,6 +42,9 @@ export default function CalendarPage() {
                   {e.startTime ? ` · ${formatTime(e.startTime)}` : ""}
                   {e.location ? ` · ${e.location}` : ""}
                 </div>
+                {e.times && (
+                  <div style={{ fontSize: "0.95rem", marginTop: "0.2rem" }}>{e.times}.</div>
+                )}
                 {e.regular && (
                   <div style={{ fontSize: "0.85rem", color: "var(--ink-faint)", fontStyle: "italic" }}>
                     Regular meeting night. Confirm with the Secretary before you travel.

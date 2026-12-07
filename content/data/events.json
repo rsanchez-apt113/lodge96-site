@@ -191,11 +191,12 @@
   {
     "title": "Knights of Pythias December Monthly Meeting",
     "date": "2026-12-10",
-    "startTime": "18:30",
-    "endTime": "20:00",
+    "startTime": "18:00",
+    "endTime": null,
     "location": "Knights of Pythias Lodge, 1320 Wyoming Ave, Boulder City, NV 89005",
-    "description": "Fellowship at 6:30pm and meeting at 7:00pm. Members Only. Join us to attend the next meeting. Regular members don’t forget to let Jerry or Lou know if you won’t be attending. &nbsp; &nbsp; &nbsp;",
-    "public": false
+    "description": "Meeting at 6:00pm, with dinner afterwards at 7:00pm. Members Only. Join us to attend the next meeting. Regular members don’t forget to let Jerry or Lou know if you won’t be attending.",
+    "public": false,
+    "times": "Meeting at 6:00, dinner afterwards at 7:00"
   },
   {
     "title": "Knights of Pythias Holiday Party",
