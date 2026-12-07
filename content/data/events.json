@@ -199,12 +199,22 @@
     "times": "Meeting at 6:00, dinner afterwards at 7:00"
   },
   {
+    "title": "Best Dam Wine Walk - Boulder City",
+    "date": "2026-12-12",
+    "startTime": null,
+    "endTime": null,
+    "location": "Historic District, Boulder City, NV",
+    "description": "The Knights of Pythias are taking part in the December Best Dam Wine Walk in Boulder City's Historic District, followed by our Holiday Party. Check the Boulder City Chamber for tickets and check-in times. https://www.bouldercitychamber.com/best-dam-wine-walk",
+    "times": "Wine Walk with the Knights, followed by our Holiday Party",
+    "public": true
+  },
+  {
     "title": "Knights of Pythias Holiday Party",
     "date": "2026-12-12",
     "startTime": null,
     "endTime": null,
     "location": "Knights of Pythias Lodge, 1320 Wyoming Ave, Boulder City, NV 89005",
-    "description": "Details coming soon &nbsp; &nbsp; &nbsp;",
+    "description": "Our Holiday Party follows the Best Dam Wine Walk the same day. Details coming soon.",
     "public": false
   }
 ]
