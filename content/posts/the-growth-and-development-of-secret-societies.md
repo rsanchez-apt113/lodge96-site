@@ -8,9 +8,9 @@ part: 5
 excerpt: "Tracing the long human impulse toward fraternity, from the Saxon historian Bede to the fraternal orders of the modern age."
 ---
 
-*This article comes from a 1910 Knights of Pythias manual written by Capt. Hugh Goold Webb P.C, P.G.R..
+*This article comes from a 1910 Knights of Pythias manual written by Capt. Hugh Goold Webb P.C, P.G.R..*
 
-"If Fraternal Love held all men bound, how beautiful this world would be.”*
+*"If Fraternal Love held all men bound, how beautiful this world would be.”*
 
 Bede, the Saxon historian, tells us that when St. Paulinus came to the old Danish kingdom of Northumbria to preach the Gospel of the Christians, King Eadwine was so inclined to hear him, and wishing his people to do so too, called his council together, and asked them whether permission should be given. One of his chief Thanes said "Let us certainly hear what this man knows, for it seems to me that the life of man is like the flight of a sparrow through a large room, where you, King, are sitting at supper in winter, while storms of rain and snow rage abroad. The sparrow, I say, flying in at one door and straightway out again at another, is, while within, safe from the storm; but soon it vanishes out of sight into the darkness whence it came. So the life of man appears for a short space; but of what went before, or what is to follow, we are always ignorant." This wise saying of the old Thane can be appropriately applied to the history of secret societies; we know not their beginnings, though we can form some idea as to how they have originated by the study of ancient man and the works he has left behind, and which are found scattered throughout the whole world.
 

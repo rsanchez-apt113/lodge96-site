@@ -8,9 +8,9 @@ part: 6
 excerpt: "A 1910 Pythian manual essay on the Eleusinian Mysteries, the ancient rites that taught initiates to live well and to die with hope."
 ---
 
-*This article comes from a 1910 Knights of Pythias manual written by Capt. Hugh Goold Webb P.C, P.G.R..
+*This article comes from a 1910 Knights of Pythias manual written by Capt. Hugh Goold Webb P.C, P.G.R..*
 
-“Nothing is more excellent than the mysteries which exalt from a rude and savage state to a true humanity. They initiate us into the true principles of life, for they teach us not only to live pleasantly, but to die with better hopes.” - Cicero*
+*“Nothing is more excellent than the mysteries which exalt from a rude and savage state to a true humanity. They initiate us into the true principles of life, for they teach us not only to live pleasantly, but to die with better hopes.” - Cicero*
 
 As Pythagoras originally dwelt within the confines of the Grecian Empire, these mysteries were in all probability the first into which he was admitted. The Sacred Festival was celebrated in the city of Eleusis, a city of Attica, situated on the sea shore, northeast of Athens. These mysteries were held in higher honor than any of the others, and it seems that they had been celebrated from the very earliest times of Grecian History. In the Museum of the University of Oxford, England, there is preserved a fragment of marble on which is an inscription giving the date of 1399 B. C, during the reign of Erechtheus, as the date of their institution.
 

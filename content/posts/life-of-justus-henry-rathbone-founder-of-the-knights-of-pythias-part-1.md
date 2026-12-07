@@ -12,7 +12,7 @@ excerpt: "The early life of Justus H. Rathbone, Past Supreme Chancellor and Foun
 
 Justus H. Rathbone is a Past Supreme Chancellor and Founder of the Order.
 
-*"His bequest to the world was a civic organization whose eternal principles are peace and good and goodwill" *— Past Grand Chancellor Goodrich, New York.
+*"His bequest to the world was a civic organization whose eternal principles are peace and good and goodwill"* — Past Grand Chancellor Goodrich, New York.
 
 JUSTUS H. RATHBONE was born on the 29th of October, 1839, at Deerfield, a town situated in Oneida County, State of New York. His father, Justus Hull Rathbone, was a noted lawyer practicing at Utica, New York, and his mother, Sarah Elizabeth Dwight, was a member of the celebrated Dwight family of New England, and a lineal descendant of Jonathan Edwards, a noted Presbyterian clergyman. Rathbone was baptized Henry Edward Dwight Rathbone, but when he was ten years old (1849), his parents dropped from his name Edwin Dwight, and substituted Justus, so that, in the future he was known by the name that has come down to us, Justus Henry Rathbone; a name of which Past Supreme Chancellor Valkenberg says, that "To those who have the pleasure of knowing him, is synonymous with every thing that is true and devoted in human nature."
 
