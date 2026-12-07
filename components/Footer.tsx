@@ -44,6 +44,7 @@ export default function Footer() {
             <ul style={{ listStyle: "none", padding: 0, margin: "0.9rem 0 0", fontSize: "0.95rem", lineHeight: 2 }}>
               <li><Link href="/blog/">The Blog</Link></li>
               <li><Link href="/library/">The Library</Link></li>
+              <li><Link href="/photos/">Photos and Video</Link></li>
               <li><Link href="/media/">Pythian Media</Link></li>
               <li><a href={asset("/feed.xml")}>RSS Feed</a></li>
               {LODGE.facebook && <li><a href={LODGE.facebook}>Facebook</a></li>}

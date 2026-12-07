@@ -5,6 +5,7 @@ author: "Clark County Lodge No. 96"
 series: "originals"
 topic: "Founding"
 excerpt: "A schoolteacher, a pocket Bible and thirteen men in wartime Washington."
+image: "/img/pd/rathbone.jpg"
 ---
 
 Justus Henry Rathbone was born on October 29, 1839, in Deerfield, New York. He was a musician, an amateur actor and a lover of Shakespeare. One of his dance tunes was later played at President Garfield's inaugural ball.

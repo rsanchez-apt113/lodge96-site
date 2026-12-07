@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Crest from "@/components/Crest";
 import PageHead from "@/components/PageHead";
+import Plate from "@/components/Plate";
 import { LINKS } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -76,6 +77,14 @@ export default function HistoryPage() {
 
         <div className="prose" style={{ marginTop: "3rem" }}>
           <h2>A legend of friendship</h2>
+          <Plate
+            float="right"
+            src="/img/pd/damon-and-pythias-1914.jpg"
+            alt="Two actors in Greek costume clasp hands, one in a toga and one in armor"
+            caption="Damon and Pythias as Hollywood saw them, in a still from the 1914 silent film."
+            credit="Public domain, Wikimedia Commons"
+            href="https://commons.wikimedia.org/wiki/Category:The_Story_of_Damon_and_Pythias"
+          />
           <p className="dropcap">
             The Knights of Pythias take their name from a story told in the ancient world about two followers of
             Pythagoras in Syracuse. A man condemned to death by the tyrant Dionysius asks leave to go home and settle his
@@ -89,6 +98,14 @@ export default function HistoryPage() {
           </p>
 
           <h2>Born in the last year of the Civil War</h2>
+          <Plate
+            float="left"
+            src="/img/pd/rathbone.jpg"
+            alt="Engraved portrait of Justus Henry Rathbone wearing a Pythian jewel"
+            caption="Justus Henry Rathbone, founder and Past Supreme Chancellor of the Order."
+            credit="Library of Congress"
+            href="https://www.loc.gov/item/2003656896/"
+          />
           <p>
             Justus Henry Rathbone was a musician, an amateur actor and a schoolteacher in Eagle Harbor, Michigan, when he
             wrote a ritual based on the story. He had found it in a play by the Irish dramatist John Banim, first staged
@@ -102,7 +119,15 @@ export default function HistoryPage() {
             his first members on a pocket Bible his mother gave him. The Order still keeps it.
           </p>
 
-          <h2>A charter from Congress</h2>
+          <h2 className="clear">A charter from Congress</h2>
+          <Plate
+            float="right"
+            src="/img/pd/memorial-chart-1875.jpg"
+            alt="An ornate engraved Knights of Pythias memorial chart with scenes from the ranks"
+            caption="A memorial chart from the Supreme Lodge of the World, the certificate a new Knight received around 1875. Lithograph by T. Hunter of Philadelphia."
+            credit="Library of Congress"
+            href="https://www.loc.gov/item/2011645614/"
+          />
           <p>
             The Grand Lodge of the District of Columbia was organized that April and the Supreme Lodge in 1868. In 1870
             the Supreme Lodge incorporated under a new act of Congress that let organizations in the District of Columbia
@@ -115,7 +140,7 @@ export default function HistoryPage() {
             Lincoln&rsquo;s own lifetime, so we tell it here as tradition.
           </p>
 
-          <h2>Growth</h2>
+          <h2 className="clear">Growth</h2>
           <p>
             The Order spread fast after the war. The Grand Lodge of Ontario was instituted in 1872, and by 1923 the
             Knights of Pythias counted roughly 908,000 members. Lodges ran an Endowment Rank that sold life insurance to
@@ -126,6 +151,13 @@ export default function HistoryPage() {
             Presidents William McKinley, Warren G. Harding and Franklin D. Roosevelt were Knights. So were Vice President
             Hubert Humphrey, Justices Hugo Black and Benjamin Cardozo, William Jennings Bryan and Louis Armstrong.
           </p>
+          <Plate
+            src="/img/pd/uniform-rank-richmond-1902.jpg"
+            alt="A crowd of uniformed Knights gathered in a street before a parade"
+            caption="Part of the Uniform Rank just before the parade at Richmond, May 20, 1902."
+            credit="Public domain, Wikimedia Commons"
+            href="https://commons.wikimedia.org/wiki/File:Richmond_Knights_of_Pythias,_May_20_1902.jpg"
+          />
         </div>
       </section>
 
@@ -184,6 +216,14 @@ export default function HistoryPage() {
       <section className="wrap" style={{ paddingTop: "4rem" }}>
         <div className="prose">
           <h2>Pythians in Nevada</h2>
+          <Plate
+            float="right"
+            src="/img/pd/virginia-city-hall.jpg"
+            alt="The two-story Knights of Pythias hall in Virginia City with its iron balcony"
+            caption="The Pythian hall in Virginia City, photographed for the Historic American Buildings Survey in 1937."
+            credit="Library of Congress"
+            href="https://www.loc.gov/item/nv0010/"
+          />
           <p>
             Nevada once counted 45 Pythian lodges and more than 2,000 members, in Virginia City and Gold Hill, in Eureka,
             Tonopah and Goldfield, and in nearly every mining camp and railroad town that could raise a hall. Nevada Lodge
@@ -195,7 +235,7 @@ export default function HistoryPage() {
             Rhyolite, passed into the keeping of our lodge.
           </p>
 
-          <h2>Clark County Lodge #96</h2>
+          <h2 className="clear">Clark County Lodge #96</h2>
           <p>
             Our lodge has two beginnings. The Knights of Pythias first opened a lodge in Boulder City in 1939,
             according to a 2026 profile of the lodge on bouldercity.com.

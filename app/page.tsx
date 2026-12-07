@@ -1,5 +1,6 @@
 import Link from "next/link";
 import PostList from "@/components/PostList";
+import Plate from "@/components/Plate";
 import { getPosts } from "@/lib/content";
 import { toCard } from "@/lib/cards";
 import { getUpcoming, formatEventDate, formatTime } from "@/lib/events";
@@ -83,6 +84,39 @@ export default function Home() {
       </div>
 
       <section className="wrap" style={{ paddingTop: "4rem" }}>
+        <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: "1rem", flexWrap: "wrap" }}>
+          <div>
+            <span className="rubric rubric-red">From the archives</span>
+            <h2 style={{ fontSize: "2.3rem", marginTop: "0.5rem" }}>160 years of Pythian art</h2>
+          </div>
+          <Link href="/history/">Our history</Link>
+        </div>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(15rem, 1fr))", gap: "1.5rem", alignItems: "start" }}>
+          <Plate
+            src="/img/pd/chart-1872.jpg"
+            alt="A colorful 1872 Knights of Pythias print with scenes of knights and the letters F, C and B"
+            caption="A Knights of Pythias print from 1872, eight years after the founding."
+            credit="Library of Congress"
+            href="https://www.loc.gov/item/2003656409/"
+          />
+          <Plate
+            src="/img/pd/encampment-1894.jpg"
+            alt="Knights in uniform seated under a Connecticut Brigade headquarters tent"
+            caption="The Connecticut Brigade's headquarters at the Pythian encampment in Washington, D.C., in 1894."
+            credit="Library of Congress"
+            href="https://www.loc.gov/item/2012646435/"
+          />
+          <Plate
+            src="/img/pd/kp-record-1890.jpg"
+            alt="A brightly colored K. of P. Record certificate framed by scenes from the ranks"
+            caption="A K. of P. Record from 1890, the colorful certificate a Knight framed for the parlor wall."
+            credit="Public domain, Wikimedia Commons"
+            href="https://commons.wikimedia.org/wiki/File:Knights_of_Pythias_membership_certificate_1890.jpg"
+          />
+        </div>
+      </section>
+
+      <section className="wrap" style={{ paddingTop: "2rem" }}>
         <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: "1rem", flexWrap: "wrap" }}>
           <div>
             <span className="rubric rubric-red">The lodge blog</span>

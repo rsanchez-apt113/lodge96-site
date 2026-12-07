@@ -9,6 +9,7 @@ const NAV = [
   { href: "/library/", label: "Library" },
   { href: "/lodges/", label: "Find a lodge" },
   { href: "/calendar/", label: "Calendar" },
+  { href: "/photos/", label: "Photos" },
   { href: "/members/", label: "Our lodge" },
 ];
 

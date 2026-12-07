@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageHead from "@/components/PageHead";
+import Plate from "@/components/Plate";
 import { LODGE } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -79,6 +80,13 @@ export default function JoinPage() {
                 <span>Facebook: <a style={{ color: "var(--candle)" }} href={LODGE.facebook}>Clark County Lodge No. 96</a></span>
               )}
             </div>
+            <Plate
+              src="/img/pd/chart-1886.jpg"
+              alt="An ornate 1886 Knights of Pythias certificate with painted scenes and statues"
+              caption="A Knights of Pythias certificate from 1886, made to hang in a Knight's home."
+              credit="Library of Congress"
+              href="https://www.loc.gov/item/2003674452/"
+            />
           </div>
 
           <div>

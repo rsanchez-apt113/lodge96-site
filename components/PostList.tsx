@@ -58,7 +58,7 @@ export default function PostList({
       )}
 
       {shown.length === 0 && (
-        <p style={{ color: "var(--ink-faint)", fontStyle: "italic" }}>Nothing in this series yet. The first one is on its way.</p>
+        <p style={{ color: "var(--ink-faint)", fontStyle: "italic" }}>Nothing in this series.</p>
       )}
 
       <div>

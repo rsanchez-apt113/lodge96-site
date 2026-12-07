@@ -5,6 +5,7 @@ author: "Clark County Lodge No. 96"
 series: "originals"
 topic: "The Order"
 excerpt: "Page, Esquire, Knight, and the letters F, C and B."
+image: "/img/pd/memorial-chart-1875.jpg"
 ---
 
 People who ask about joining often want to know what actually happens when a man becomes a Knight of Pythias. We keep the details of our ritual private, as fraternal orders have for centuries. The outline is no secret.

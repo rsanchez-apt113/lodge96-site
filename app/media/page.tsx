@@ -1,3 +1,4 @@
+import Plate from "@/components/Plate";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -58,6 +59,14 @@ export default function MediaPage() {
           There is almost no Pythian media in the world. What exists, we point to
           here, and we are glad it exists.
         </p>
+        <Plate
+          width="44rem"
+          src="/img/pd/parade-ferndale-1896.jpg"
+          alt="A Pythian parade with horses and carriages on a small-town main street"
+          caption="A Pythian parade in Ferndale, California, on May 8, 1896."
+          credit="Public domain, Wikimedia Commons"
+          href="https://commons.wikimedia.org/wiki/File:Knights_of_Pythian_Parade_1896.jpg"
+        />
       </section>
 
       {/* ——— The Knight Life ——— */}

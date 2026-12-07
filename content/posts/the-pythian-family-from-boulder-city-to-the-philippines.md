@@ -5,6 +5,7 @@ author: "Clark County Lodge No. 96"
 series: "originals"
 topic: "Lodges"
 excerpt: "You have Brothers in more places than you think."
+image: "/img/pd/uniform-rank-richmond-1902.jpg"
 ---
 
 Clark County Lodge #96 is one small hall in Boulder City. It is also one link in a chain that runs across North America and overseas.

@@ -5,6 +5,7 @@ author: "Clark County Lodge No. 96"
 series: "originals"
 topic: "Legend"
 excerpt: "The 2,400-year-old friendship that gave our Order its name."
+image: "/img/pd/damon-and-pythias-1914.jpg"
 ---
 
 Every Knight of Pythias carries the name of a man who lived some 2,400 years ago. Most people have never heard his story. It is worth telling, because everything our Order stands for begins with it.
