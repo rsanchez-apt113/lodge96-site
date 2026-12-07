@@ -17,7 +17,8 @@ const YEARS: [string, string][] = [
   ["1870", "The Supreme Lodge incorporates under a new act of Congress for corporations in the District of Columbia."],
   ["1894", "Congress passes an act incorporating the Supreme Lodge by name, approved June 29."],
   ["1923", "Membership reaches roughly 908,000, close to its all-time peak."],
-  ["1996", "Clark County Lodge #96 is re-formed in Boulder City, Nevada."],
+  ["1939", "A Pythian lodge opens in Boulder City, Nevada."],
+  ["1996", "Clark County Lodge #96 is re-formed in Boulder City by Knights who had moved west."],
 ];
 
 const RANKS = [
@@ -190,14 +191,23 @@ export default function HistoryPage() {
             were sold.
           </p>
           <p>
-            The banner of Shoshone Lodge No. 31, from the ghost town of Rhyolite, hangs in our hall today.
+            The Las Vegas Review-Journal reported that the banner of Shoshone Lodge No. 31, from the ghost town of
+            Rhyolite, passed into the keeping of our lodge.
           </p>
 
           <h2>Clark County Lodge #96</h2>
           <p>
-            Our lodge was re-formed in Boulder City in 1996, largely by retired Knights from Brooklyn, New York. Dan
-            Deanin was its first Chancellor Commander. Today it is the only Pythian lodge in southern Nevada, and it meets
-            on the second Thursday of every month.
+            Our lodge has two beginnings. The Knights of Pythias first opened a lodge in Boulder City in 1939,
+            according to a 2026 profile of the lodge on bouldercity.com.
+          </p>
+          <p>
+            In 1996 the lodge was re-formed, largely by retired Knights from Brooklyn, New York, who had settled in
+            Boulder City, according to the Las Vegas Review-Journal. Our list of{" "}
+            <Link href="/members/">Past Chancellor Commanders</Link> begins that year with Dan Deanin. We are still
+            piecing together what happened in the years between, and we will add it here as we learn it.
+          </p>
+          <p>
+            Today we are the only Pythian lodge in southern Nevada. We meet on the second Thursday of every month.
           </p>
           <p>
             <Link href="/members/">Meet the officers</Link> · <Link href="/join/">Ask about joining</Link>
@@ -208,7 +218,8 @@ export default function HistoryPage() {
             <a href="https://en.wikipedia.org/wiki/Knights_of_Pythias">Wikipedia</a>,{" "}
             <a href="https://www.govinfo.gov/link/statute/28/96">the 1894 act in the Statutes at Large</a>,{" "}
             <a href="https://www.loc.gov/item/nv0010/">Library of Congress survey of the Virginia City hall</a> and the{" "}
-            <a href="https://www.reviewjournal.com/?p=408975">Las Vegas Review-Journal</a>.
+            <a href="https://www.reviewjournal.com/news/pythians-trace-roots-to-states-earliest-days/">Las Vegas Review-Journal</a> and{" "}
+            <a href="https://www.bouldercity.com/knights-of-pythias-offer-community-support/">bouldercity.com</a>.
           </p>
         </div>
       </section>
