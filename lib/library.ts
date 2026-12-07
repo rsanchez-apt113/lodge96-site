@@ -131,8 +131,8 @@ export const LIBRARY: Text[] = [
     url: "https://archive.org/details/knightsofpythias00knig",
     kind: "Ritual & Monitor",
     blurb:
-      "From the parallel Black Order, founded at Vicksburg in 1880 after the white Supreme Lodge refused a charter to Black Pythians in 1869. At its height it counted near two hundred thousand members; in Florida, as many as one in six Black men enrolled.",
-    why: "The only freely scanned official text of that Order that we have been able to confirm. Its history is inseparable from ours, and it is very rarely told alongside it.",
+      "The ceremonies a lodge of the period used to lay a cornerstone and dedicate a new Castle Hall, from the Pythian order that grew among Black Americans after 1880.",
+    why: "A rare look at how a Castle Hall was formally opened, in words written to be spoken aloud on the day.",
   },
   {
     slug: "first-digest-1877",

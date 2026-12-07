@@ -56,6 +56,7 @@ draft: true                # optional: holds the post back even after its date
 - Every original links its sources.
 - Book chapters are labeled as historical texts (the page does this automatically
   from `series` and `book`). Views in them belong to their authors and their era.
+- Do not write about the Supreme Lodge's 1869 refusal to charter a Black lodge or the split that followed. The lodge has decided to leave that out for now. If a Webb chapter touches it, publish the chapter as written but do not draw attention to it in the plain-English version or in captions.
 - Posts go live automatically on their date. Anything that needs a human decision
   gets `draft: true` and a line in the summary.
 - House style: no Oxford commas, almost no em dashes, real sentences rather than
