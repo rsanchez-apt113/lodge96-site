@@ -24,7 +24,7 @@ export default function Footer() {
               <a href={`mailto:${LODGE.email}`}>{LODGE.email}</a>
             </p>
             <p style={{ fontSize: "0.95rem" }}>
-              <Link href="/join/">How to join</Link> · <Link href="/calendar/">Calendar</Link>
+              <Link href="/join/">How to Join</Link> · <Link href="/calendar/">Calendar</Link>
             </p>
           </div>
 
@@ -42,10 +42,10 @@ export default function Footer() {
           <div>
             <span className="rubric">Read and follow</span>
             <ul style={{ listStyle: "none", padding: 0, margin: "0.9rem 0 0", fontSize: "0.95rem", lineHeight: 2 }}>
-              <li><Link href="/blog/">The blog</Link></li>
-              <li><Link href="/library/">The library</Link></li>
-              <li><Link href="/media/">Pythian media</Link></li>
-              <li><a href={asset("/feed.xml")}>RSS feed</a></li>
+              <li><Link href="/blog/">The Blog</Link></li>
+              <li><Link href="/library/">The Library</Link></li>
+              <li><Link href="/media/">Pythian Media</Link></li>
+              <li><a href={asset("/feed.xml")}>RSS Feed</a></li>
               {LODGE.facebook && <li><a href={LODGE.facebook}>Facebook</a></li>}
             </ul>
           </div>
