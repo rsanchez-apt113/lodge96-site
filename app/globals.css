@@ -1,0 +1,707 @@
+/* ============================================================
+   LETTERPRESS ARCHIVE
+   A design system for the Knights of Pythias, Clark County #96.
+   Cream stock, iron-gall ink, one vermillion. Engraved plates.
+   ============================================================ */
+
+:root {
+  /* An 1864 lodge broadside: cream stock, navy ink, and the three Pythian
+     colours (Page blue, Esquire gold, Knight red) as the only decoration. */
+  --paper: #f6f1e4;
+  --paper-deep: #ece5d2;
+  --paper-edge: #d9d2bf;
+  --ink: #14203d;
+  --ink-soft: #3f4760;
+  --ink-faint: #646a7d;
+
+  --blue: #1d3c8a; /* Page */
+  --blue-bright: #4f77d8;
+  --gold: #8a6d12; /* Esquire, darkened enough to read as text on cream */
+  --gold-bright: #c29a1e;
+  --red: #b1271f; /* Knight */
+  --red-bright: #d8483e;
+
+  /* Castle Hall and the masthead: the navy field */
+  --night: #101a33;
+  --night-raised: #18244a;
+  --candle: #e6bf45;
+  --candle-soft: #b9a25c;
+
+  --rule: rgba(20, 32, 61, 0.22);
+  --rule-soft: rgba(20, 32, 61, 0.1);
+
+  --measure: 40rem;
+  --gutter: clamp(1.25rem, 5vw, 4rem);
+
+  --font-display: var(--font-fell-sc), "IM Fell English SC", Georgia, serif;
+  --font-serif: var(--font-fell), "IM Fell English", Georgia, serif;
+  --font-body: var(--font-franklin), "Libre Franklin", system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+/* ---- Paper grain. The whole thing sits on stock, not on a screen. ---- */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 100;
+  opacity: 0.22;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.34'/%3E%3C/svg%3E");
+}
+
+/* ============================================================
+   TYPE
+   ============================================================ */
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: 1.1;
+  margin: 0;
+  text-wrap: balance;
+}
+
+.display {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 7vw, 5.5rem);
+  line-height: 1;
+}
+
+/* Letterspaced small caps — the running heads of a printed monitor */
+.rubric {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.32em;
+  font-weight: 600;
+  color: var(--ink-faint);
+  display: block;
+}
+
+.rubric-red {
+  color: var(--red);
+}
+
+.rubric-blue {
+  color: var(--blue);
+}
+
+/* Rank accents — apply .rank-page / .rank-esquire / .rank-knight to recolor
+   a block in the heraldry of that degree. */
+.rank-page {
+  --accent: var(--blue);
+}
+.rank-esquire {
+  --accent: var(--gold);
+}
+.rank-knight {
+  --accent: var(--red);
+}
+
+/* Drop cap — first paragraph of a set text */
+.dropcap::first-letter {
+  font-family: var(--font-display);
+  float: left;
+  font-size: 4.6em;
+  line-height: 0.78;
+  padding: 0.05em 0.09em 0 0;
+  color: var(--red);
+}
+
+a {
+  color: inherit;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+  text-decoration-color: var(--rule);
+  transition: text-decoration-color 180ms ease, color 180ms ease;
+}
+
+a:hover {
+  color: var(--red);
+  text-decoration-color: var(--red);
+}
+
+/* ============================================================
+   RULES — printers' ornaments, not <hr>s
+   ============================================================ */
+
+.rule {
+  border: 0;
+  border-top: 1px solid var(--rule);
+  margin: 0;
+}
+
+.rule-double {
+  border: 0;
+  border-top: 3px double var(--rule);
+  margin: 0;
+}
+
+/* A centered ornament: ——— ✦ ——— */
+.ornament {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  color: var(--red);
+  margin: 3.5rem 0;
+}
+
+.ornament::before,
+.ornament::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--rule);
+}
+
+.ornament span {
+  font-size: 0.85rem;
+  letter-spacing: 0.3em;
+}
+
+/* ============================================================
+   LAYOUT
+   ============================================================ */
+
+.wrap {
+  max-width: 76rem;
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.wrap-narrow {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.prose {
+  max-width: var(--measure);
+}
+
+.prose p {
+  margin: 0 0 1.25em;
+}
+
+.prose a {
+  color: var(--blue);
+}
+
+.prose ul,
+.prose ol {
+  padding-left: 1.25rem;
+  margin: 0 0 1.25em;
+}
+
+.prose img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Set texts from the old books read in a book face */
+.prose-book {
+  font-family: var(--font-serif);
+  font-size: 1.18rem;
+  line-height: 1.6;
+}
+
+.prose h2 {
+  font-size: 1.9rem;
+  margin: 2.6em 0 0.7em;
+}
+
+.prose h3 {
+  font-size: 1.35rem;
+  margin: 2em 0 0.5em;
+}
+
+.prose blockquote {
+  margin: 2em 0;
+  padding-left: 1.5rem;
+  border-left: 2px solid var(--red);
+  font-style: italic;
+  color: var(--ink-soft);
+}
+
+/* ============================================================
+   ENGRAVINGS — public-domain plates from the 1894/95 regalia catalogs.
+   Printed, not photographed: knock out the white, let them sit on the stock.
+   ============================================================ */
+
+.engraving {
+  mix-blend-mode: multiply;
+  filter: contrast(1.15) sepia(0.18);
+  opacity: 0.92;
+}
+
+/* ============================================================
+   CASTLE HALL — the dark treatment for the ritual pages.
+   Applied by adding .castle to a <main>.
+   ============================================================ */
+
+.castle {
+  --paper: var(--night);
+  --paper-deep: var(--night-raised);
+  --ink: #e8ddc4;
+  --ink-soft: #a2957a;
+  --ink-faint: #6d6350;
+  /* The heraldry has to lift off black, so it burns hotter in the dark */
+  --red: #c0392b;
+  --blue: #6d9bc9;
+  --gold: #c9a227;
+  --rule: rgba(201, 162, 39, 0.28);
+  --rule-soft: rgba(201, 162, 39, 0.12);
+
+  background: var(--night);
+  color: var(--ink);
+  position: relative;
+}
+
+/* Candlelight: a single warm source, top-center, falling off fast */
+.castle::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse 70% 50% at 50% 0%,
+    rgba(201, 162, 39, 0.13),
+    transparent 70%
+  );
+}
+
+.castle .engraving {
+  mix-blend-mode: screen;
+  filter: invert(1) contrast(1.25) sepia(0.5) hue-rotate(2deg) brightness(0.95);
+  opacity: 0.75;
+}
+
+.castle .dropcap::first-letter {
+  color: var(--candle);
+}
+
+.castle .rubric {
+  color: var(--candle-soft);
+}
+
+/* ============================================================
+   MOTION — one orchestrated load. Ink meeting paper is a press impression,
+   not a fade: it arrives with weight.
+   ============================================================ */
+
+@keyframes impress {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
+    filter: blur(3px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+.impress {
+  animation: impress 900ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.d1 { animation-delay: 60ms; }
+.d2 { animation-delay: 180ms; }
+.d3 { animation-delay: 320ms; }
+.d4 { animation-delay: 480ms; }
+.d5 { animation-delay: 660ms; }
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+:focus-visible {
+  outline: 3px solid var(--gold-bright);
+  outline-offset: 2px;
+}
+
+/* ============================================================
+   MASTHEAD & FOOTER: the navy field with the tricolour rule
+   ============================================================ */
+
+.masthead {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--night);
+  color: #fff;
+  border-bottom: 4px solid;
+  border-image: linear-gradient(90deg, var(--blue-bright) 0 33.3%, var(--gold-bright) 33.3% 66.6%, var(--red-bright) 66.6%) 1;
+}
+
+.masthead a {
+  color: #d7dcec;
+  text-decoration: none;
+}
+
+.masthead a:hover,
+.masthead a[aria-current="page"] {
+  color: var(--candle);
+}
+
+.masthead .brand {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: #fff;
+  line-height: 1.1;
+}
+
+.masthead nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.masthead .join-link {
+  color: var(--candle);
+}
+
+.site-footer {
+  background: var(--night);
+  color: #b9c0d6;
+  margin-top: 6rem;
+  padding: 3.5rem 0 2.5rem;
+  position: relative;
+  z-index: 10;
+}
+
+.site-footer a {
+  color: var(--candle);
+}
+
+.site-footer .rubric {
+  color: #8f97b0;
+}
+
+/* ============================================================
+   HOME: the F C B opening
+   ============================================================ */
+
+.hero {
+  background: var(--night);
+  color: #fff;
+  padding: clamp(2.5rem, 6vw, 4rem) 0 clamp(3rem, 7vw, 4.5rem);
+}
+
+.fcb {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 0 0 1.75rem;
+}
+
+.fcb div {
+  border-top: 6px solid;
+  padding-top: 0.5rem;
+  animation: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.fcb b {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(64px, 20vw, 180px);
+  line-height: 0.85;
+}
+
+.fcb span {
+  font-size: clamp(10px, 2.6vw, 14px);
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #d7dcec;
+}
+
+.fcb .f { border-color: var(--blue-bright); }
+.fcb .f b { color: #7ea0f2; }
+.fcb .c { border-color: var(--gold-bright); animation-delay: 0.08s; }
+.fcb .c b { color: var(--candle); }
+.fcb .b { border-color: var(--red-bright); animation-delay: 0.16s; }
+.fcb .b b { color: #ee6a5f; }
+
+@keyframes rise {
+  from { transform: translateY(18px); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 6vw, 3.4rem);
+  max-width: 20ch;
+}
+
+.hero .lede {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.3rem;
+  color: #d7dcec;
+  max-width: 52ch;
+  margin: 1rem 0 1.75rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.85rem 1.4rem;
+  background: var(--gold-bright);
+  color: var(--night);
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  border-radius: 2px;
+}
+
+.btn:hover {
+  color: var(--night);
+  background: var(--candle);
+}
+
+.btn.ghost {
+  background: transparent;
+  color: inherit;
+  box-shadow: inset 0 0 0 2px currentColor;
+}
+
+.btn.red {
+  background: var(--red);
+  color: #fff;
+}
+
+.meet {
+  background: #fffdf7;
+  border: 1px solid var(--paper-edge);
+  border-left: 6px solid var(--red);
+  padding: 1.1rem 1.25rem;
+  display: grid;
+  gap: 0.25rem;
+  margin-top: -1.5rem;
+  position: relative;
+}
+
+.meet b {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 1.5rem;
+}
+
+/* ============================================================
+   BLOG: series filter chips
+   ============================================================ */
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.chip {
+  border: 0;
+  border-radius: 999px;
+  padding: 0.45rem 0.9rem;
+  font: 600 0.85rem var(--font-body);
+  background: var(--paper-deep);
+  color: var(--ink);
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.chip[aria-pressed="true"] {
+  background: var(--night);
+  color: #fff;
+}
+
+.series-tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.series-originals { color: var(--red); }
+.series-webb-1910 { color: var(--blue); }
+.series-plain-english { color: var(--gold); }
+
+/* ============================================================
+   DIRECTORY MAP
+   ============================================================ */
+
+.dir-map {
+  background: #fffdf7;
+  border: 1px solid var(--paper-edge);
+  border-radius: 10px;
+  padding: 14px;
+}
+
+.dir-grid {
+  display: grid;
+  grid-template-columns: repeat(11, 1fr);
+  gap: 4px;
+}
+
+.tile {
+  aspect-ratio: 1;
+  border: 0;
+  border-radius: 5px;
+  background: var(--paper-deep);
+  color: var(--ink-faint);
+  font: 600 11px/1 var(--font-body);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 0;
+  min-width: 0;
+}
+
+.tile.gd { box-shadow: inset 0 0 0 2px var(--gold-bright); color: var(--ink); cursor: pointer; }
+.tile.has { background: var(--blue); color: #fffdf7; cursor: pointer; }
+.tile .n { font-size: 10px; font-weight: 400; font-variant-numeric: tabular-nums; }
+.tile.home::after { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--red); box-shadow: 0 0 0 2px #fffdf7; }
+.tile[aria-pressed="true"], .dir-chip[aria-pressed="true"] { outline: 3px solid var(--red); outline-offset: 1px; }
+
+@media (min-width: 600px) {
+  .tile { font-size: 14px; }
+  .tile .n { font-size: 12px; }
+}
+
+.dir-chip {
+  border: 0;
+  border-radius: 999px;
+  padding: 7px 12px;
+  font: 600 13px var(--font-body);
+  background: var(--paper-deep);
+  color: var(--ink);
+  box-shadow: inset 0 0 0 2px var(--gold-bright);
+  cursor: pointer;
+}
+
+.dir-chip.has { background: var(--blue); color: #fffdf7; }
+
+.dir-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin-top: 12px;
+  font-size: 13px;
+  color: var(--ink-faint);
+}
+
+.dir-key i {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  vertical-align: -1px;
+  margin-right: 5px;
+}
+
+.dir-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: #fffdf7;
+  border: 1px solid var(--paper-edge);
+  border-radius: 10px;
+}
+
+.dir-list li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2px 12px;
+  padding: 11px 14px;
+  border-top: 1px solid var(--paper-edge);
+}
+
+.dir-list li:first-child { border-top: 0; }
+.dir-list li.home { box-shadow: inset 4px 0 0 var(--red); }
+.dir-list a { color: var(--blue); }
+
+.field {
+  flex: 1 1 220px;
+  min-width: 0;
+  padding: 11px 12px;
+  border: 1px solid var(--paper-edge);
+  border-radius: 8px;
+  background: #fffdf7;
+  color: var(--ink);
+  font: 16px var(--font-body);
+}
+
+.plain-btn {
+  padding: 11px 14px;
+  border: 1px solid var(--paper-edge);
+  border-radius: 8px;
+  background: #fffdf7;
+  color: var(--ink);
+  font: 600 14px var(--font-body);
+  cursor: pointer;
+}
+
+/* Two-up grids collapse on phones */
+@media (max-width: 720px) {
+  .stack-sm {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
+
+.notice {
+  background: var(--paper-deep);
+  border-left: 4px solid var(--gold-bright);
+  padding: 0.9rem 1.1rem;
+  font-size: 0.95rem;
+}
+
+.skip {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  z-index: 200;
+  background: var(--candle);
+  color: var(--night);
+  padding: 0.5rem 1rem;
+}
+
+.skip:focus {
+  left: 0.5rem;
+}

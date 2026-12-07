@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Supreme Lodge, Knights of Pythias",
+    "jurisdiction": "National",
+    "kind": "supreme",
+    "city": "Los Angeles, CA",
+    "url": "https://www.pythias.org/",
+    "status": "active",
+    "lastSeen": "2026-07",
+    "note": "The governing body of the Order and the only fraternal organization ever chartered by an Act of Congress. It publishes the quarterly Pythian International (Winter 2026 issue current) and hosts free webspace for Grand Lodges that cannot maintain their own — which is why many state sites live under pythias.org subpaths."
+  },
+  {
+    "name": "Pythian Sisters, Supreme Temple",
+    "jurisdiction": "National",
+    "kind": "sisters",
+    "city": "United States and Canada",
+    "url": "https://www.pythiansisters.org/",
+    "status": "active",
+    "lastSeen": "2026-07",
+    "note": "The Order's women's branch, and quietly its healthiest wing: its convention page currently lists fourteen Grand Temple conventions across 2026, from Chilliwack BC (May) to Wilsonville OR (October), plus Ontario in 2027 — more scheduled gatherings than the Knights' own state directory can show."
+  },
+  {
+    "name": "Tempe Lodge No. 26",
+    "jurisdiction": "Arizona",
+    "kind": "lodge",
+    "city": "Tempe, AZ",
+    "url": "https://www.tempeeventcenter.org/",
+    "status": "active",
+    "lastSeen": "2023-08",
+    "note": "Chartered May 3, 1907. Its hall on East Apache Boulevard IS the Tempe Events Center — a bookable 125-seat public wedding and events venue whose rental income funds the lodge's charity, and which doubles as a Maricopa County polling site and a concert room. The clearest example in the Order of a lodge hall that pays for itself. Members still meet there the 1st and 3rd Wednesday at 7:30pm."
+  },
+  {
+    "name": "Tustin Lodge No. 85",
+    "jurisdiction": "California",
+    "kind": "lodge",
+    "city": "Tustin, CA",
+    "url": "https://tustinpythians.com/",
+    "status": "active",
+    "lastSeen": "2025-01",
+    "note": "Publishes a full 2025 officer roster under Chancellor Commander JJ Marx at 397 El Camino Real. Effectively California's public face: the Supreme Lodge's link for the California Grand Lodge (capythians.com) actually resolves to this lodge's own website."
+  },
+  {
+    "name": "Grand Lodge of Indiana",
+    "jurisdiction": "Indiana",
+    "kind": "grand-lodge",
+    "city": "New Castle, IN",
+    "url": "https://indianapythias.org/",
+    "status": "active",
+    "lastSeen": "2026-06",
+    "note": "The most consistently published Grand Lodge in the Order: a monthly Indiana Pythian Service Newsletter that has not missed an issue (June 2026 out on the 16th), a high-school senior scholarship program, and a joint Grand Lodge/Grand Temple convention with the Pythian Sisters held July 15-18."
+  },
+  {
+    "name": "Damascus Lodge No. 445",
+    "jurisdiction": "Kansas",
+    "kind": "lodge",
+    "city": "Emporia, KS",
+    "url": "https://missouripythians.org/damascus-lodge-445/",
+    "status": "active",
+    "lastSeen": "2025-11",
+    "note": "Instituted October 3, 2020 — one of the very few genuinely new Pythian lodges of the last decade. Meets the first Saturday of each month, and works the Topeka Renaissance Festival in costume as the 'Guards of Flinthaven,' which is both its fundraiser and its recruiting pitch. Sits in Kansas but under the Missouri grand domain."
+  },
+  {
+    "name": "Grand Lodge of Missouri",
+    "jurisdiction": "Missouri",
+    "kind": "grand-lodge",
+    "city": "Missouri, Kansas and Arkansas",
+    "url": "https://missouripythians.org/",
+    "status": "active",
+    "lastSeen": "2026-04",
+    "note": "Instituted 1871; its grand domain now absorbs Kansas and Arkansas as well, a common late-stage consolidation in the Order. Actively recruiting rather than merely surviving — it is running a membership contest through July 2026 and reports organizing a prospective new lodge in St. Charles."
+  },
+  {
+    "name": "Grand Lodge of Nevada",
+    "jurisdiction": "Nevada",
+    "kind": "grand-lodge",
+    "city": "Nevada",
+    "url": "http://www.knightsofpythiasnevada.org/",
+    "status": "active",
+    "lastSeen": "2025-09",
+    "note": "Held its Grand Lodge convention September 11-13, 2025 at Sunset Station in Henderson. Lists three subordinate lodges with real meeting nights: Clark County No. 96 in Boulder City (2nd and 4th Thursday), Amity No. 8 in Reno (1st Tuesday), and Wells No. 23 in Sparks. Site is served over plain HTTP with no TLS certificate."
+  },
+  {
+    "name": "Grand Lodge of New Jersey",
+    "jurisdiction": "New Jersey",
+    "kind": "grand-lodge",
+    "city": "New Jersey",
+    "url": "https://www.njpythians.com/",
+    "status": "active",
+    "lastSeen": "2025-06",
+    "note": "Chartered in Camden on March 16, 1868 — the third Grand Lodge ever founded, organized by Samuel L. Read, the Order's first Supreme Chancellor. Publishes a current Grand Council roster for the 2025-26 term and runs a 501(c)(3), the NJ Knights of Pythias Charities Foundation."
+  },
+  {
+    "name": "Benjamin N. Cardozo Lodge No. 163/157",
+    "jurisdiction": "New Jersey",
+    "kind": "lodge",
+    "city": "Fair Lawn, NJ",
+    "url": "https://www.cardozospeaks.org/",
+    "status": "active",
+    "lastSeen": "2025-09",
+    "note": "Meets the 1st and 3rd Wednesday at 8:15pm in the Fair Lawn Senior Center and runs an unusually social calendar for a surviving lodge — a Dine-A-Round, the Memorial Day parade, a New York Boulders minor-league ballgame and tailgate, and an Officers Cotillion. Its domain name, cardozospeaks.org, reflects a lodge built around a speaker series."
+  },
+  {
+    "name": "Grand Lodge of New York",
+    "jurisdiction": "New York",
+    "kind": "grand-lodge",
+    "city": "New York",
+    "url": "https://kopny.com/",
+    "status": "active",
+    "lastSeen": "2026-05",
+    "note": "The busiest Pythian jurisdiction in North America and the best-documented: spring 2026 alone brought a Shield presentation at FDR Lodge, a Red Blazer presentation at Alliance-MidIsland, a district deputy dinner, and a Morris Smoller Social Service Fund grant to the Menorah Center. Grand Chancellor Bryan Hoffman; the Grand Lodge office keeps staffed hours on Tuesdays and Thursdays."
+  },
+  {
+    "name": "New City Orangetown Lodge No. 854",
+    "jurisdiction": "New York",
+    "kind": "lodge",
+    "city": "New City, NY",
+    "url": "https://www.kop854.org/",
+    "status": "active",
+    "lastSeen": "2026-06",
+    "note": "Meets the 2nd and 4th Tuesday at 7pm at the community center on Zukor Road. Installed its 2026-27 officers on June 9, 2026, and its calendar is refreshingly unpretentious — the Grand Chancellor's dinner one week, hot dog night the next. Runs its own scholarship association."
+  },
+  {
+    "name": "Grand Lodge of North Carolina",
+    "jurisdiction": "North Carolina",
+    "kind": "grand-lodge",
+    "city": "North Carolina",
+    "url": "https://www.nckop.com/",
+    "status": "active",
+    "lastSeen": "2026-07",
+    "note": "Six lodges still working, including Centre No. 3, Cumberland No. 5 and Dobbin No. 13, with the Grand Lodge convention set for September 18, 2026. Recent business runs to officer installations, the Paladin award, and the Cherryville community Thanksgiving."
+  },
+  {
+    "name": "Grand Lodge of Pennsylvania",
+    "jurisdiction": "Pennsylvania",
+    "kind": "grand-lodge",
+    "city": "Pennsylvania",
+    "url": "http://pakofp.org/",
+    "status": "active",
+    "lastSeen": "2025-10",
+    "note": "Four lodges: Defiance No. 335 (Newtown), Steuben No. 113 (Philadelphia), Hyde Park Farview No. 306 (Scranton), and Gravity No. 19 in Waymart — instituted March 18, 2023 and the newest lodge chartered in the state. Grand Chancellor Hank Coleman took the gavel at the August 2025 convention; the testimonial dinner followed that October at the Buck Hotel. Served over plain HTTP; the HTTPS certificate is misconfigured."
+  },
+  {
+    "name": "Defiance Lodge No. 335",
+    "jurisdiction": "Pennsylvania",
+    "kind": "lodge",
+    "city": "Newtown, PA",
+    "url": "http://kofp.org/",
+    "status": "active",
+    "lastSeen": "2026-07",
+    "note": "Publishes a complete meeting calendar for all of 2026 — the last Tuesday of every month except December — and is the de facto home of the Pennsylvania Grand Lodge, which holds its meetings and convention here. Its fixed traditions are the February audit dinner at the Washington Crossing Inn, a spring Ladies' Night, and a September clam bake at the lodge, 'winds and tides permitting.' Not listed in the Supreme Lodge directory."
+  },
+  {
+    "name": "Grand Lodge of Quebec",
+    "jurisdiction": "Quebec",
+    "kind": "grand-lodge",
+    "city": "Montreal, QC",
+    "url": "https://www.knightsofpythias.qc.ca/",
+    "status": "active",
+    "lastSeen": "2026-05",
+    "note": "Has reinvented itself as a speaker series rather than a ritual lodge: it runs public Zoom talks in partnership with B'nai Brith Canada, the most recent on May 26, 2026. One of only two Canadian grand domains with a maintained web presence."
+  }
+]
