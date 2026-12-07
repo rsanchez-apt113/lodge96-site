@@ -5,4 +5,4 @@ named by its library slug (for example `webb-1910.txt`). The weekly run reads th
 next chapter from these files. Download the "FULL TEXT" file from the book's
 Internet Archive page and add it here.
 
-Waiting for: `webb-1910.txt`, then `carnahan-1888.txt`.
+`webb-1910.txt` is in place, with its chapter index in `webb-1910.md`. Next: `carnahan-1888.txt`.
