@@ -69,7 +69,7 @@ export default function LibraryPage() {
         })}
 
         <div style={{ display: "flex", alignItems: "center", gap: "1.5rem", marginBottom: "1.5rem" }}>
-          <span className="rubric rubric-red">Coming to the library</span>
+          <span className="rubric rubric-red">More Pythian books</span>
           <span style={{ flex: 1, height: 1, background: "var(--rule)" }} />
         </div>
         {QUEUE.map((b) => (
