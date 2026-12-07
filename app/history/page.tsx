@@ -236,6 +236,13 @@ export default function HistoryPage() {
           </p>
 
           <h2 className="clear">Clark County Lodge #96</h2>
+          <Plate
+            float="right"
+            src="/img/site/members-lodge-photo-2.jpg"
+            alt="The lodge's front window lettered Knights of Pythias, Clark County Lodge No. 96, with the F.C.B. emblem"
+            caption="Our front window on Wyoming Avenue in Boulder City."
+            credit="Clark County Lodge No. 96"
+          />
           <p>
             Our lodge has two beginnings. The Knights of Pythias first opened a lodge in Boulder City in 1939,
             according to a 2026 profile of the lodge on bouldercity.com.

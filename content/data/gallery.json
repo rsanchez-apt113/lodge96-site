@@ -1,9 +1,18 @@
 [
   {
-    "slug": "our-sign",
+    "slug": "our-hall",
     "date": "2026-05-25",
-    "title": "Our sign on Wyoming Avenue",
-    "caption": "The Clark County Lodge No. 96 sign in Boulder City.",
-    "photos": [{ "src": "/img/site/home-lodge-photo-1.jpg", "alt": "The Clark County Lodge No. 96 sign against an evening sky" }]
+    "title": "Our hall on Wyoming Avenue",
+    "caption": "The Clark County Lodge No. 96 sign and our front window in Boulder City.",
+    "photos": [
+      {
+        "src": "/img/site/home-lodge-photo-1.jpg",
+        "alt": "The Clark County Lodge No. 96 sign against an evening sky"
+      },
+      {
+        "src": "/img/site/members-lodge-photo-2.jpg",
+        "alt": "The lodge's front window lettered Knights of Pythias, Clark County Lodge No. 96, with the F.C.B. emblem"
+      }
+    ]
   }
 ]
