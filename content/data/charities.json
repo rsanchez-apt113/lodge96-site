@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "name": "St. Jude's Ranch for Children",
+    "url": "https://www.stjudesranch.org/",
+    "note": "A home and services for children and young people who have been abused, neglected or left without a family."
+  },
+  {
+    "name": "Boulder City High School",
+    "note": "Our town's high school, home of the Eagles."
+  },
+  {
+    "name": "Boulder City Animal Shelter",
+    "url": "https://bcnv.org/340/Animal-Control",
+    "note": "The city shelter on Yucca Street, run by Boulder City Animal Control."
+  }
+]

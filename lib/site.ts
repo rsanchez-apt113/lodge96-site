@@ -27,8 +27,8 @@ export const LODGE = {
     name: "Jerry Roth",
     phone: "702-565-1430",
     tel: "+17025651430",
-    email: "rothjdr1945@aol.com",
   },
+  email: "knightsofpythiasccl96@gmail.com",
   facebook: "https://www.facebook.com/61590374761997/",
 };
 

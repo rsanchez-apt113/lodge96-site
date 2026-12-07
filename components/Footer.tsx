@@ -21,6 +21,9 @@ export default function Footer() {
               {LODGE.town}. We meet on {LODGE.meets}. {LODGE.meetTime}.
             </p>
             <p style={{ fontSize: "0.95rem" }}>
+              <a href={`mailto:${LODGE.email}`}>{LODGE.email}</a>
+            </p>
+            <p style={{ fontSize: "0.95rem" }}>
               <Link href="/join/">How to join</Link> · <Link href="/calendar/">Calendar</Link>
             </p>
           </div>

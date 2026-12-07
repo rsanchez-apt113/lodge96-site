@@ -71,7 +71,7 @@ export default function LodgesPage() {
             Tell us and we will fix it. Send the lodge name and number, where and when it meets, and its website or
             Facebook page if it has one. There is no cost and nothing to join. We just want the Order to be findable.
           </p>
-          <a className="btn red" href={`mailto:${LODGE.secretary.email}?subject=${subject}`}>Email a correction</a>
+          <a className="btn red" href={`mailto:${LODGE.email}?subject=${subject}`}>Email a correction</a>
         </div>
       </section>
     </main>
