@@ -35,7 +35,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: npx next build
+      - run: npx next build || (sleep 30 && npx next build) || (sleep 60 && npx next build)
       - run: touch out/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
