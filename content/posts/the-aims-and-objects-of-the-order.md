@@ -6,6 +6,7 @@ series: "webb-1910"
 book: "webb-1910"
 part: 2
 excerpt: "The aims of the Order stated plainly: the elevation, the happiness, and the betterment of mankind."
+image: "/img/posts/aims-and-objects.jpg"
 ---
 
 *This article comes from a 1910 Knights of Pythias manual written by Capt. Hugh Goold Webb P.C, P.G.R..*

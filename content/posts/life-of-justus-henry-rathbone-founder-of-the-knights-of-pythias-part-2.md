@@ -6,6 +6,7 @@ series: "webb-1910"
 book: "webb-1910"
 part: 4
 excerpt: "The later years of Justus H. Rathbone, beginning with his presentation of the Bible to the Supreme Lodge."
+image: "/img/posts/rathbone-part-2.jpg"
 ---
 
 *This article comes from a 1910 Knights of Pythias manual written by Capt. Hugh Goold Webb P.C, P.G.R..*

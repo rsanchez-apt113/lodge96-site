@@ -45,6 +45,8 @@ export type Post = {
   /** slug of the paired post: a chapter's plain-English companion, or the chapter it retells */
   pair?: string;
   draft?: boolean;
+  /** site path of a header image, e.g. /img/posts/foo.jpg */
+  image?: string;
   body: string;
 };
 

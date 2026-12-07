@@ -6,6 +6,7 @@ series: "webb-1910"
 book: "webb-1910"
 part: 6
 excerpt: "A 1910 Pythian manual essay on the Eleusinian Mysteries, the ancient rites that taught initiates to live well and to die with hope."
+image: "/img/posts/mysteries-of-eleusis.jpg"
 ---
 
 *This article comes from a 1910 Knights of Pythias manual written by Capt. Hugh Goold Webb P.C, P.G.R..*

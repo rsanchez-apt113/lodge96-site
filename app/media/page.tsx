@@ -128,7 +128,7 @@ export default function MediaPage() {
                 }}
               >
                 <iframe
-                  src="https://www.youtube.com/embed?listType=user_uploads&list=TheKnightLifePodcast"
+                  src="https://www.youtube-nocookie.com/embed/videoseries?list=UU3jV7RloJcevZA436PzVZsA"
                   title="The Knight Life Podcast"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                   allowFullScreen

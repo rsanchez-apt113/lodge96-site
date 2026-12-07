@@ -6,6 +6,7 @@ series: "webb-1910"
 book: "webb-1910"
 part: 3
 excerpt: "The early life of Justus H. Rathbone, Past Supreme Chancellor and Founder of the Order, through the founding of the Knights of Pythias."
+image: "/img/posts/rathbone-part-1.jpg"
 ---
 
 *This article comes from a 1910 Knights of Pythias manual written by Capt. Hugh Goold Webb P.C, P.G.R..*

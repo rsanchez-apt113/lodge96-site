@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageHead from "@/components/PageHead";
-import { LIBRARY, KINDS, QUEUE } from "@/lib/library";
+import { LIBRARY, KINDS, QUEUE, coverOf } from "@/lib/library";
+import { asset } from "@/lib/site";
 import { getPosts } from "@/lib/content";
 
 export const metadata: Metadata = {
@@ -40,7 +41,12 @@ export default function LibraryPage() {
               {texts.map((t) => {
                 const n = chapters(t.slug);
                 return (
-                  <article key={t.slug} style={{ padding: "1.75rem 0", borderTop: "1px solid var(--rule-soft)" }}>
+                  <article key={t.slug} style={{ padding: "1.75rem 0", borderTop: "1px solid var(--rule-soft)", display: "grid", gridTemplateColumns: "6.5rem minmax(0, 1fr)", gap: "1.5rem", alignItems: "start" }}>
+                    <Link href={`/library/${t.slug}/`} aria-hidden="true" tabIndex={-1}>
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src={asset(coverOf(t) ?? "")} alt="" loading="lazy" style={{ width: "100%", height: "auto", display: "block", boxShadow: "0 1px 4px rgba(20,32,61,0.25)" }} />
+                    </Link>
+                    <div>
                     <h2 style={{ fontSize: "1.65rem", maxWidth: "48rem" }}>
                       <Link href={`/library/${t.slug}/`} style={{ textDecoration: "none" }}>{t.title}</Link>
                     </h2>
@@ -54,6 +60,7 @@ export default function LibraryPage() {
                       {" · "}
                       <a href={t.url} target="_blank" rel="noopener noreferrer">Read the scan at the Internet Archive</a>
                     </p>
+                    </div>
                   </article>
                 );
               })}

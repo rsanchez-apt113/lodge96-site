@@ -4,7 +4,7 @@ import Link from "next/link";
 import Markdown from "@/components/Markdown";
 import { SERIES, getAllPosts, getPost, getPosts, isLive, formatDate, readingTime } from "@/lib/content";
 import { LIBRARY } from "@/lib/library";
-import { absolute } from "@/lib/site";
+import { absolute, asset } from "@/lib/site";
 
 export function generateStaticParams() {
   return getAllPosts().map((p) => ({ slug: p.slug }));
@@ -65,6 +65,13 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
             {post.author ? ` · ${post.author}` : ""}
           </p>
         </header>
+
+        {post.image && (
+          <figure style={{ margin: "0 auto 2.5rem", textAlign: "center" }}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={asset(post.image)} alt="" style={{ maxWidth: "min(100%, 34rem)", height: "auto", display: "inline-block" }} />
+          </figure>
+        )}
 
         {isBook && book && (
           <p className="notice" style={{ marginBottom: "2rem" }}>

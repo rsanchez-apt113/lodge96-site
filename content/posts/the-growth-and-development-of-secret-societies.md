@@ -6,6 +6,7 @@ series: "webb-1910"
 book: "webb-1910"
 part: 5
 excerpt: "Tracing the long human impulse toward fraternity, from the Saxon historian Bede to the fraternal orders of the modern age."
+image: "/img/posts/secret-societies.jpg"
 ---
 
 *This article comes from a 1910 Knights of Pythias manual written by Capt. Hugh Goold Webb P.C, P.G.R..*

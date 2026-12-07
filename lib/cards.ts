@@ -11,6 +11,7 @@ export function toCard(p: Post): PostCard {
     series: p.series,
     seriesLabel: SERIES[p.series]?.label ?? p.series,
     readTime: readingTime(p.body),
+    image: p.image,
   };
 }
 

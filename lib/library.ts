@@ -22,6 +22,12 @@ export type Text = {
   why: string;
 };
 
+/** Cover or title-page scan saved from the Internet Archive, named by the scan's identifier. */
+export function coverOf(t: { url: string }): string | undefined {
+  const id = t.url.split("/details/")[1]?.split(/[/?#]/)[0];
+  return id ? `/img/books/${id}.jpg` : undefined;
+}
+
 export const LIBRARY: Text[] = [
   {
     slug: "webb-1910",

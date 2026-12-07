@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { asset } from "@/lib/site";
 
 export type PostCard = {
   slug: string;
@@ -12,6 +13,7 @@ export type PostCard = {
   series: string;
   seriesLabel: string;
   readTime: string;
+  image?: string;
 };
 
 export default function PostList({
@@ -27,8 +29,8 @@ export default function PostList({
   // Allow /blog/?series=webb-1910 links from the library and elsewhere.
   useEffect(() => {
     const s = new URLSearchParams(window.location.search).get("series");
-    if (s && filters?.[s]) setSeries(s);
-  }, [filters]);
+    if (s && filters?.[s] && posts.some((p) => p.series === s)) setSeries(s);
+  }, [filters, posts]);
 
   function choose(s: string | null) {
     setSeries(s);
@@ -47,7 +49,7 @@ export default function PostList({
           <button type="button" className="chip" aria-pressed={series === null} onClick={() => choose(null)}>
             Everything
           </button>
-          {Object.entries(filters).map(([key, label]) => (
+          {Object.entries(filters).filter(([key]) => posts.some((p) => p.series === key)).map(([key, label]) => (
             <button key={key} type="button" className="chip" aria-pressed={series === key} onClick={() => choose(key)}>
               {label}
             </button>
@@ -67,13 +69,17 @@ export default function PostList({
             style={{
               textDecoration: "none",
               display: "grid",
-              gridTemplateColumns: "minmax(0, 1fr) auto",
+              gridTemplateColumns: post.image ? "4.5rem minmax(0, 1fr) auto" : "minmax(0, 1fr) auto",
               gap: "1.5rem",
               alignItems: "baseline",
               padding: "1.4rem 0",
               borderTop: "1px solid var(--rule-soft)",
             }}
           >
+            {post.image && (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={asset(post.image)} alt="" loading="lazy" style={{ width: "4.5rem", height: "4.5rem", objectFit: "cover", alignSelf: "start", marginTop: "0.3rem" }} />
+            )}
             <div>
               <span className={`series-tag series-${post.series}`}>{post.seriesLabel}</span>
               <h3 style={{ fontSize: "1.55rem", marginTop: "0.35rem" }}>{post.title}</h3>

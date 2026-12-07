@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import PageHead from "@/components/PageHead";
-import { LIBRARY } from "@/lib/library";
+import { LIBRARY, coverOf } from "@/lib/library";
+import { asset } from "@/lib/site";
 import { getPosts, formatDate } from "@/lib/content";
 
 export function generateStaticParams() {
@@ -34,6 +35,10 @@ export default async function BookPage({ params }: { params: Promise<{ book: str
         <p>
           <a href={b.url} target="_blank" rel="noopener noreferrer">Read the full scan free at the Internet Archive</a>
         </p>
+        {coverOf(b) && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={asset(coverOf(b)!)} alt={`Title page of ${b.title}`} style={{ width: "12rem", maxWidth: "100%", height: "auto", marginTop: "1rem", boxShadow: "0 1px 6px rgba(20,32,61,0.25)" }} />
+        )}
       </PageHead>
 
       <section className="wrap" style={{ paddingTop: "2.5rem" }}>
