@@ -29,8 +29,7 @@ export const LODGE = {
     tel: "+17025651430",
     email: "rothjdr1945@aol.com",
   },
-  /** Set this once the lodge confirms its Facebook Page address. */
-  facebook: "",
+  facebook: "https://www.facebook.com/61590374761997/",
 };
 
 export const LINKS = {

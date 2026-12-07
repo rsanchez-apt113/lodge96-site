@@ -75,6 +75,9 @@ export default function JoinPage() {
               <span>Phone: <a style={{ color: "var(--candle)" }} href={`tel:${s.tel}`}>{s.phone}</a></span>
               <span>Email: <a style={{ color: "var(--candle)" }} href={`mailto:${s.email}?subject=${encodeURIComponent("Asking about the Knights of Pythias")}`}>{s.email}</a></span>
               <span>{LODGE.address}</span>
+              {LODGE.facebook && (
+                <span>Facebook: <a style={{ color: "var(--candle)" }} href={LODGE.facebook}>Clark County Lodge No. 96</a></span>
+              )}
             </div>
           </div>
 
