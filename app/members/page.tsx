@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageHead from "@/components/PageHead";
+import Charities from "@/components/Charities";
 import officers from "@/content/data/officers.json";
 import { asset, LODGE } from "@/lib/site";
 
@@ -45,6 +46,10 @@ export default function MembersPage() {
             />
           </figure>
         </div>
+      </section>
+
+      <section className="wrap" id="charity" style={{ paddingTop: "3rem" }}>
+        <Charities />
       </section>
 
       <section className="wrap" style={{ paddingTop: "3rem" }}>

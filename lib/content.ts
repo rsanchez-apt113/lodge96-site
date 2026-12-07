@@ -22,6 +22,10 @@ export const SERIES: Record<string, { label: string; blurb: string }> = {
     label: "Webb, 1910",
     blurb: "Chapters from Hugh Goold Webb's 1910 history of the Order, in his own words.",
   },
+  news: {
+    label: "Pythian News",
+    blurb: "A monthly roundup of what lodges and Grand Lodges around the world are doing.",
+  },
   "plain-english": {
     label: "Plain English",
     blurb: "Shorter modern retellings of the book chapters, with notes where historians have since revised the old view.",

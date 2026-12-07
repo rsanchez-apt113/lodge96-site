@@ -705,3 +705,4 @@ a:hover {
 .skip:focus {
   left: 0.5rem;
 }
+.series-news { color: var(--ink-soft); }

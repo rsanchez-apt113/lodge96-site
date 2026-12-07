@@ -5,6 +5,7 @@ import { toCard } from "@/lib/cards";
 import { getUpcoming, formatEventDate, formatTime } from "@/lib/events";
 import { LODGE, LINKS } from "@/lib/site";
 import { LODGES, GRAND_DOMAINS } from "@/lib/directory";
+import charities from "@/content/data/charities.json";
 
 export default function Home() {
   const latest = getPosts().slice(0, 4).map(toCard);
@@ -67,6 +68,9 @@ export default function Home() {
               <li>Keep a brotherhood of men who look out for one another</li>
               <li>Keep 160 years of Pythian history alive, in public, on this site</li>
             </ul>
+            {(charities as unknown[]).length > 0 && (
+              <p><Link href="/members/#charity">The causes we support</Link></p>
+            )}
           </div>
           <div>
             <h2 style={{ fontSize: "1.8rem" }}>Traveling?</h2>

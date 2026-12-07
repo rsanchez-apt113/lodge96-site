@@ -62,6 +62,31 @@ draft: true                # optional: holds the post back even after its date
 - House style: no Oxford commas, almost no em dashes, real sentences rather than
   clipped fragments, and no padded lists.
 
+## Pythian news
+
+Every weekly run also searches the web for Knights of Pythias news from anywhere in
+the world: Grand Lodge and lodge websites, local newspapers, the Supreme Lodge,
+Pythian Sisters and public Facebook pages. Each new item goes in `news/inbox.md`
+under "New" in the format given there. Skip anything already listed, obituaries of
+private people and anything older than three months.
+
+On the **first Monday of each month**, the Monday slot is the news roundup instead of
+an original: `series: "news"`, title "Pythian News: <Month Year>", one short
+paragraph per item in plain sentences with a link to the source, grouped loosely by
+place. Summarize in your own words and never copy an article. Then move those items
+under "Used" with the post's slug. When an item names a lodge with a Facebook page,
+put the page in the run summary so the lodge's post can tag them. If there are fewer
+than three items, skip the roundup that month and write an original instead.
+
+The 1869 rule above applies here too.
+
+## Charities
+
+`content/data/charities.json` lists the causes the lodge supports, as
+`{ "name", "url", "note" }`. The site shows them on the Our lodge page and links them
+from the home page. Only the lodge adds entries. Never add one from research.
+Originals may write about these causes and link to them once they are listed.
+
 ## Other regular jobs
 
 - **Calendar:** edit `content/data/events.json`. Monthly meetings on the second
