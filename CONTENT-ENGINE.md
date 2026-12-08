@@ -94,3 +94,12 @@ Originals may write about these causes and link to them once they are listed.
 - **Directory:** refresh `lib/directory.ts` from the Supreme Lodge listings once a
   month and update `READ_ON`.
 - **Officers:** edit `content/data/officers.json` after each election.
+
+## Podcast summaries (Media)
+
+`content/podcast/<show>/<slug>.md` gives each episode of a Pythian show its own page at `/media/<show>/<slug>/`, with the video
+embedded, a credit box linking back to the makers, and our summary with time-stamped links. Shows are listed in `lib/podcast.ts`.
+Summaries are written on Rob's machine from local WhisperX transcripts (kept in `Desktop\Knights of Pythias\knight-life`, never in
+this public repo), following `knight-life\SUMMARY-BRIEF.md`. The weekly task does not write summaries. It only checks
+https://www.youtube.com/@TheKnightLifePodcast/videos and, if an episode is newer than the newest file in
+`content/podcast/knight-life/`, adds a line to `news/inbox.md`: `NEW KNIGHT LIFE EPISODE: <title> <url>`.

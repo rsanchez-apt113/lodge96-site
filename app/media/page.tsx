@@ -1,5 +1,7 @@
 import Plate from "@/components/Plate";
 import type { Metadata } from "next";
+import Link from "next/link";
+import { getEpisodes } from "@/lib/podcast";
 
 export const metadata: Metadata = {
   title: "Media",
@@ -35,6 +37,7 @@ const LINKS = [
 ];
 
 export default function MediaPage() {
+  const episodes = getEpisodes("knight-life");
   return (
     <main>
       <section
@@ -93,7 +96,7 @@ export default function MediaPage() {
               </h2>
               <p style={{ marginTop: "1.25rem", color: "var(--ink-soft)" }}>
                 A podcast about the Knights of Pythias, made by Pythians. As far as
-                we can tell it is the only one of its kind.
+                we can tell it is the only one still making new episodes.
               </p>
               <p style={{ color: "var(--ink-soft)" }}>
                 We had nothing to do with making it. We are simply glad somebody
@@ -119,6 +122,26 @@ export default function MediaPage() {
               >
                 Watch on YouTube →
               </a>
+              {episodes.length > 0 && (
+                <Link
+                  href="/media/knight-life/"
+                  style={{
+                    display: "inline-block",
+                    marginTop: "1.5rem",
+                    marginLeft: "1rem",
+                    border: "1px solid var(--candle)",
+                    color: "var(--candle)",
+                    padding: "0.9rem 2rem",
+                    fontSize: "0.72rem",
+                    textTransform: "uppercase",
+                    letterSpacing: "0.22em",
+                    fontWeight: 700,
+                    textDecoration: "none",
+                  }}
+                >
+                  Every episode, summarized ({episodes.length})
+                </Link>
+              )}
             </div>
 
             <div

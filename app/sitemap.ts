@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { getPosts } from "@/lib/content";
 import { LIBRARY } from "@/lib/library";
 import { absolute } from "@/lib/site";
+import { getEpisodes, liveShows } from "@/lib/podcast";
 
 export const dynamic = "force-static";
 
@@ -10,6 +11,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...pages.map((p) => ({ url: absolute(p) })),
     ...LIBRARY.map((b) => ({ url: absolute(`/library/${b.slug}/`) })),
+    ...liveShows().flatMap((s) => [
+      { url: absolute(`/media/${s}/`) },
+      ...getEpisodes(s).map((e) => ({ url: absolute(`/media/${s}/${e.slug}/`), lastModified: e.date })),
+    ]),
     ...getPosts().map((p) => ({ url: absolute(`/blog/${p.slug}/`), lastModified: p.date })),
   ];
 }
