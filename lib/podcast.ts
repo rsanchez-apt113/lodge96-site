@@ -15,6 +15,34 @@ export const SHOWS: Record<
     url: "https://www.youtube.com/@TheKnightLifePodcast",
     contact: "theknightlifepodcast@gmail.com",
   },
+  "cardozo-lodge": {
+    title: "Talks from Benjamin N. Cardozo Lodge",
+    maker: "Benjamin N. Cardozo Lodge No. 163/157",
+    blurb:
+      "Brothers of Benjamin N. Cardozo Lodge in Fair Lawn, New Jersey, telling the Order's founding stories at their own meetings: Justus Rathbone, the Founder's Week and the legend of Damon and Pythias.",
+    url: "https://www.youtube.com/@BenjaminN.CardozoLodge",
+  },
+  "historical-light": {
+    title: "Historical Light Masonic Podcast",
+    maker: "the Historical Light Masonic Podcast",
+    blurb:
+      "A Masonic history podcast. Its episode on the Knights of Pythias is the longest modern conversation about the Order we have found.",
+    url: "https://www.youtube.com/@HistoricalLight",
+  },
+  "points-of-light": {
+    title: "Points of Light Radio",
+    maker: "Points of Light Radio",
+    blurb:
+      "Stan Miller's podcast about fraternal orders. He has sat down with Pythians from Virginia to London, and his show is how The Knight Life's host first found the Order.",
+    url: "https://www.youtube.com/@pointsoflightradio9785",
+  },
+  "tacoma-talks": {
+    title: "Tacoma Talks",
+    maker: "Tacoma Talks",
+    blurb:
+      "A local show from Tacoma, Washington. Its tour of the Pythian Temple, home of Commencement Lodge No. 7, walks through the building and its lodge room.",
+    url: "https://www.youtube.com/@tacomatalks6889",
+  },
 };
 
 export type Episode = {

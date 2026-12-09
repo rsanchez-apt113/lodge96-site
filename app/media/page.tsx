@@ -1,7 +1,7 @@
 import Plate from "@/components/Plate";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getEpisodes } from "@/lib/podcast";
+import { SHOWS, getEpisodes, liveShows } from "@/lib/podcast";
 
 export const metadata: Metadata = {
   title: "Media",
@@ -36,8 +36,67 @@ const LINKS = [
   },
 ];
 
+/** Things we link to but do not summarize. */
+const WATCH = [
+  {
+    title: "Brotherhood and Benevolence: Exploring the Knights of Pythias",
+    kind: "Podcast · 2023",
+    body: "Episode 133 of The Ordinary, Extraordinary Cemetery, a podcast about the stories behind gravestones. Its hosts trace the Order from Damon and Pythias to Justus Rathbone.",
+    url: "https://www.podpage.com/the-ordinary-extraordinary-cemetery/episode-133-brotherhood-and-benevolence-exploring-the-knights-of-pythias-and-their-legacy",
+  },
+  {
+    title: "Forgotten Resting Places: Knights of Pythias",
+    kind: "Podcast · 2024",
+    body: "A short episode from a Pennsylvania school district's podcast about a small cemetery that holds the graves of sixteen Pythians.",
+    url: "https://podcasts.apple.com/us/podcast/forgotten-resting-places-knights-of-pythias-with-ms/id1528525145?i=1000674033054",
+  },
+  {
+    title: "The Secret Society That Tried to Heal America After the Civil War",
+    kind: "Article · WETA · 2025",
+    body: "Washington's public broadcaster on the Order's founding in the capital in 1864.",
+    url: "https://boundarystones.weta.org/2025/02/07/knights-pythias-secret-society-tried-heal-america-after-civil-war",
+  },
+  {
+    title: "The Pythian Temple in Deep Ellum",
+    kind: "Video · CBS Texas · 2020",
+    body: "A short news piece on the five-story Pythian Temple in Dallas and what it meant to the city a century ago.",
+    url: "https://www.youtube.com/watch?v=BrT8Upva_Ao",
+  },
+  {
+    title: "Weatherford's Castle on the Hill",
+    kind: "Video · 2025",
+    body: "The Pythian Home in Weatherford, Texas, built by the Knights of Pythias in 1909.",
+    url: "https://www.youtube.com/watch?v=NknVqVd5OoI",
+  },
+  {
+    title: "Pythian Castle, Springfield, Missouri",
+    kind: "Video · 2021",
+    body: "A short history of the castle the Order built in 1913 as the Pythian Home of Missouri. It is open for tours today.",
+    url: "https://www.youtube.com/watch?v=SfxI09VMt54",
+  },
+  {
+    title: "Knights of Pythias Hall gets a historical marker",
+    kind: "Video · WLOX · Gulfport",
+    body: "A Mississippi Pythian hall is recognized as a historic site.",
+    url: "https://www.youtube.com/watch?v=WZ7jFLdNxsM",
+  },
+  {
+    title: "A Walk Through the Tombstones: Knights of Pythias Cemetery",
+    kind: "Video · 2016",
+    body: "A quiet walk through the Pythian cemetery in Smithville, Indiana.",
+    url: "https://www.youtube.com/watch?v=Ir9PTW4On7A",
+  },
+  {
+    title: "John Heller at a Knights of Pythias and Pythian Sisters meeting",
+    kind: "Video · 2012",
+    body: "A Holocaust survivor tells his story to New Jersey Pythians and Pythian Sisters, in two parts.",
+    url: "https://www.youtube.com/watch?v=FA0YhwOmIjo",
+  },
+];
+
 export default function MediaPage() {
   const episodes = getEpisodes("knight-life");
+  const others = liveShows().filter((s) => s !== "knight-life");
   return (
     <main>
       <section
@@ -175,6 +234,74 @@ export default function MediaPage() {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* ——— Other Pythian voices ——— */}
+      {others.length > 0 && (
+        <section className="wrap" style={{ paddingTop: "4.5rem" }}>
+          <span className="rubric rubric-red">More to watch</span>
+          <h2 style={{ fontSize: "2.4rem", marginTop: "0.75rem" }}>Other Pythian voices</h2>
+          <p style={{ marginTop: "1rem", maxWidth: "40rem", color: "var(--ink-soft)" }}>
+            Lodge talks, interviews and tours made by other people. We summarized each one so you can find the part you
+            want, and every page sends you back to the makers.
+          </p>
+          <div style={{ marginTop: "2rem" }}>
+            {others.map((key) => {
+              const s = SHOWS[key];
+              const n = getEpisodes(key).length;
+              return (
+                <Link
+                  key={key}
+                  href={`/media/${key}/`}
+                  style={{
+                    textDecoration: "none",
+                    display: "block",
+                    padding: "1.9rem 0",
+                    borderTop: "1px solid var(--rule-soft)",
+                  }}
+                >
+                  <span className="rubric" style={{ color: "var(--red)" }}>
+                    {n === 1 ? "1 video" : `${n} videos`} summarized
+                  </span>
+                  <h3 style={{ fontSize: "1.5rem", marginTop: "0.6rem" }}>{s.title}</h3>
+                  <p style={{ color: "var(--ink-soft)", margin: "0.5rem 0 0", maxWidth: "46rem", fontSize: "1.02rem" }}>
+                    {s.blurb}
+                  </p>
+                </Link>
+              );
+            })}
+          </div>
+        </section>
+      )}
+
+      {/* ——— Worth a look ——— */}
+      <section className="wrap" style={{ paddingTop: "4.5rem" }}>
+        <span className="rubric rubric-red">Worth a look</span>
+        <h2 style={{ fontSize: "2.4rem", marginTop: "0.75rem" }}>Pythians in other people&apos;s work</h2>
+        <div style={{ marginTop: "2.5rem" }}>
+          {WATCH.map((l) => (
+            <a
+              key={l.url}
+              href={l.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{
+                textDecoration: "none",
+                display: "block",
+                padding: "1.9rem 0",
+                borderTop: "1px solid var(--rule-soft)",
+              }}
+            >
+              <span className="rubric" style={{ color: "var(--red)" }}>
+                {l.kind}
+              </span>
+              <h3 style={{ fontSize: "1.5rem", marginTop: "0.6rem" }}>{l.title}</h3>
+              <p style={{ color: "var(--ink-soft)", margin: "0.5rem 0 0", maxWidth: "46rem", fontSize: "1.02rem" }}>
+                {l.body}
+              </p>
+            </a>
+          ))}
         </div>
       </section>
 

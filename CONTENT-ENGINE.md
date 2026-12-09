@@ -120,3 +120,8 @@ Summaries are written on Rob's machine from local WhisperX transcripts (kept in 
 this public repo), following `knight-life\SUMMARY-BRIEF.md`. The weekly task does not write summaries. It only checks
 https://www.youtube.com/@TheKnightLifePodcast/videos and, if an episode is newer than the newest file in
 `content/podcast/knight-life/`, adds a line to `news/inbox.md`: `NEW KNIGHT LIFE EPISODE: <title> <url>`.
+
+Other shows summarized the same way (Dec 2026): `cardozo-lodge`, `historical-light`, `points-of-light` and
+`tacoma-talks`. Their transcripts live in `Desktop\Knights of Pythias\media-transcripts`, never in this repo. Links we
+point to without summarizing are the `WATCH` list in `app/media/page.tsx`. Leave out AI-narrated videos, conspiracy
+shows and ghost hunts.
