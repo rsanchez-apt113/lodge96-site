@@ -6,6 +6,7 @@ series: "webb-1910"
 book: "webb-1910"
 part: 7
 excerpt: "Webb's 1910 chapter on the Egyptian mysteries of Isis and Osiris: the judgment of the dead, the murdered king and the queen who searched the world for him."
+image: "/img/pd/isis-and-horus-faience.jpg"
 ---
 
 *From Hugh Goold Webb, A History of the Knights of Pythias and Its Branches and Auxiliary (1910), Book I, Chapter V.*

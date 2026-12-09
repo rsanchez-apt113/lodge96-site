@@ -45,9 +45,26 @@ part: 7                    # chapter order within the book (book chapters only)
 pair: "the-mysteries-of-isis-in-plain-english"  # link a chapter and its companion, both ways
 topic: "Legend"            # originals only, optional
 excerpt: "One sentence for lists, feeds and share cards."
+image: "/img/pd/isis-and-horus-faience.jpg"  # REQUIRED on every post, see below
 draft: true                # optional: holds the post back even after its date
 ---
 ```
+
+## Every post gets an image
+
+No post is ever published without `image:`. The blog list looks broken without one.
+
+- Use only public-domain or CC0 images: Wikimedia Commons (check the file's license
+  says Public domain or CC0), the Met Open Access, the Library of Congress or old
+  book scans on archive.org. Never CC BY-SA, never stock photos, never AI images.
+- First look for something that fits the subject: a statue, artifact, engraving,
+  building or old photo of the people or place in the post. Check `public/img/pd/`
+  first in case one is already there.
+- If nothing accurate turns up, use a fitting public-domain stand-in rather than
+  nothing: classical statues, temples and old architecture, Pythian brethren in old
+  photos, mountains or landscapes.
+- Save it to `public/img/pd/<short-name>.jpg`, about 1400px on the long side.
+- A plain-English companion may reuse its chapter's image.
 
 ## Guardrails
 
