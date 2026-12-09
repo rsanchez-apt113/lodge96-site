@@ -124,7 +124,7 @@ export const LIBRARY: Text[] = [
     kind: "Drill",
     blurb:
       "The drill book of the Uniform Rank — the Order's military branch, which at its height put roughly forty thousand men in uniform across nearly a thousand companies, organized on U.S. Army lines by Civil War veterans.",
-    why: "Contains the School of the Axe and Spear. The battle-axe, not the sword, is the distinctively Pythian arm, and this is why. The Uniform Rank died in the 1950s with the veterans who built it.",
+    why: "Contains the School of the Axe and Spear. If you have ever wondered why the battle-axe and not the sword is the Pythian arm, start here.",
   },
   {
     slug: "corner-stones-1918",
