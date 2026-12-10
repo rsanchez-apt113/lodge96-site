@@ -20,7 +20,7 @@ export default function LibraryPage() {
       <PageHead eyebrow="Library" title="The Pythian library">
         <p style={{ fontSize: "1.15rem" }}>
           Everything the Knights of Pythias published before 1929 is in the public domain, and much of it has been
-          scanned. Almost none of it is read today, because nobody has gathered it in one place and said what it is.
+          scanned.
         </p>
         <p style={{ color: "var(--ink-soft)" }}>
           Each book with a cover below is free to read. The ones marked as being published here come out one chapter a week, first
