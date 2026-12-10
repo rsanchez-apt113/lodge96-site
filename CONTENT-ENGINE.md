@@ -106,7 +106,7 @@ Originals may write about these causes and link to them once they are listed.
 
 ## Other regular jobs
 
-- **Calendar:** edit `content/data/events.json`. Monthly meetings on the second
+- **Calendar:** edit `content/data/events.json`. Events run by others get `"community": true` until the lodge confirms it is taking part. Monthly meetings on the second
   Thursday fill in automatically for any month that has none listed.
 - **Directory:** refresh `lib/directory.ts` from the Supreme Lodge listings once a
   month and update `READ_ON`.

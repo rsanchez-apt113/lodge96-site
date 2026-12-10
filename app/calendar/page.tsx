@@ -16,7 +16,8 @@ export default function CalendarPage() {
       <PageHead eyebrow="Calendar" title="Where to find us">
         <p style={{ fontSize: "1.1rem" }}>
           The lodge meets on {LODGE.meets}. Lodge meetings are for members. Events marked <strong style={{ color: "var(--red)" }}>open</strong>{" "}
-          are public, and you do not need an invitation to walk up and talk to us at one.
+          are public, and you do not need an invitation to walk up and talk to us at one. Events marked <strong>community</strong> are run by our neighbors in Boulder City and
+          listed here because we think you would enjoy them.
         </p>
         <p>
           <a href={asset("/calendar.ics")}>Add the lodge calendar to your phone</a>
@@ -45,14 +46,19 @@ export default function CalendarPage() {
                 {e.times && (
                   <div style={{ fontSize: "0.95rem", marginTop: "0.2rem" }}>{e.times}.</div>
                 )}
+                {e.url && (
+                  <div style={{ fontSize: "0.95rem", marginTop: "0.2rem" }}>
+                    <a href={e.url} target="_blank" rel="noopener noreferrer">Tickets and details</a>
+                  </div>
+                )}
                 {e.regular && (
                   <div style={{ fontSize: "0.85rem", color: "var(--ink-faint)", fontStyle: "italic" }}>
                     Regular meeting night. Confirm with the Secretary before you travel.
                   </div>
                 )}
               </div>
-              <span className="rubric" style={{ whiteSpace: "nowrap", color: e.public ? "var(--red)" : "var(--ink-faint)" }}>
-                {e.public ? "Open" : "Members"}
+              <span className="rubric" style={{ whiteSpace: "nowrap", color: e.public && !e.community ? "var(--red)" : "var(--ink-faint)" }}>
+                {e.community ? "Community" : e.public ? "Open" : "Members"}
               </span>
             </div>
           );

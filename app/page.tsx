@@ -170,7 +170,7 @@ export default function Home() {
                     <div style={{ fontWeight: 600 }}>{e.title}</div>
                     <div style={{ fontSize: "0.92rem", color: "var(--ink-faint)" }}>
                       {formatTime(e.startTime)}
-                      {e.public ? <span style={{ color: "var(--red)" }}> · Open to all</span> : " · Members"}
+                      {e.community ? " · Community event" : e.public ? <span style={{ color: "var(--red)" }}> · Open to all</span> : " · Members"}
                     </div>
                   </div>
                 </div>

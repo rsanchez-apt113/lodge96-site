@@ -18,6 +18,8 @@ export type LodgeEvent = {
   location?: string;
   description?: string;
   public: boolean; // can a stranger walk in?
+  community?: boolean; // run by someone else, and the lodge has not said it will be there
+  url?: string; // tickets or details
   regular?: boolean; // generated from the standing schedule
   times?: string; // a one-line schedule when the night differs from the usual, e.g. "Meeting at 6:00, dinner afterwards at 7:00"
 };

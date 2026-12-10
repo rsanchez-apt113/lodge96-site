@@ -201,11 +201,12 @@
   {
     "title": "Best Dam Wine Walk - Boulder City",
     "date": "2026-12-12",
-    "startTime": null,
-    "endTime": null,
-    "location": "Historic District, Boulder City, NV",
-    "description": "The Knights of Pythias are taking part in the December Best Dam Wine Walk in Boulder City's Historic District, followed by our Holiday Party. Check the Boulder City Chamber for tickets and check-in times. https://www.bouldercitychamber.com/best-dam-wine-walk",
-    "times": "Wine Walk with the Knights, followed by our Holiday Party",
+    "startTime": "16:00",
+    "endTime": "20:00",
+    "location": "Frank Crowe Park, 640 Nevada Way, Boulder City, NV 89005 (check-in)",
+    "description": "The Knights of Pythias are taking part in the December Best Dam Wine Walk in Boulder City's Historic District, followed by our Holiday Party. Check-in is from 4:00 to 5:30pm at Frank Crowe Park and the walk runs until 8:00pm. Tickets are required. Ages 21 and over with a physical ID. https://bestdamwinewalk.com/",
+    "times": "Wine Walk with the Knights, followed by our Holiday Party. Runs until 8:00. Check in between 4:00 and 5:30. Ages 21 and over, ticket required",
+    "url": "https://bestdamwinewalk.com/",
     "public": true
   },
   {
@@ -216,5 +217,53 @@
     "location": "Knights of Pythias Lodge, 1320 Wyoming Ave, Boulder City, NV 89005",
     "description": "Our Holiday Party follows the Best Dam Wine Walk the same day.",
     "public": false
+  },
+  {
+    "title": "Best Dam Wine Walk: Pajama Party Walk",
+    "date": "2027-01-09",
+    "startTime": "16:00",
+    "endTime": "20:00",
+    "location": "Frank Crowe Park, 640 Nevada Way, Boulder City, NV 89005 (check-in)",
+    "description": "A community event run by the Boulder City Chamber of Commerce. Check-in is from 4:00 to 5:30pm at Frank Crowe Park and the walk runs until 8:00pm. Tickets are required. Ages 21 and over with a physical ID. https://bestdamwinewalk.com/",
+    "times": "Runs until 8:00. Check in between 4:00 and 5:30. Ages 21 and over, ticket required",
+    "url": "https://bestdamwinewalk.com/",
+    "public": true,
+    "community": true
+  },
+  {
+    "title": "Best Dam Wine Walk: Mardi Gras Walk",
+    "date": "2027-02-13",
+    "startTime": "16:00",
+    "endTime": "20:00",
+    "location": "Frank Crowe Park, 640 Nevada Way, Boulder City, NV 89005 (check-in)",
+    "description": "A community event run by the Boulder City Chamber of Commerce. Check-in is from 4:00 to 5:30pm at Frank Crowe Park and the walk runs until 8:00pm. Tickets are required. Ages 21 and over with a physical ID. https://bestdamwinewalk.com/",
+    "times": "Runs until 8:00. Check in between 4:00 and 5:30. Ages 21 and over, ticket required",
+    "url": "https://bestdamwinewalk.com/",
+    "public": true,
+    "community": true
+  },
+  {
+    "title": "Best Dam Wine Walk: Lucky Leprechaun Walk",
+    "date": "2027-03-13",
+    "startTime": "16:00",
+    "endTime": "20:00",
+    "location": "Frank Crowe Park, 640 Nevada Way, Boulder City, NV 89005 (check-in)",
+    "description": "A community event run by the Boulder City Chamber of Commerce. Check-in is from 4:00 to 5:30pm at Frank Crowe Park and the walk runs until 8:00pm. Tickets are required. Ages 21 and over with a physical ID. https://bestdamwinewalk.com/",
+    "times": "Runs until 8:00. Check in between 4:00 and 5:30. Ages 21 and over, ticket required",
+    "url": "https://bestdamwinewalk.com/",
+    "public": true,
+    "community": true
+  },
+  {
+    "title": "Best Dam Wine Walk: Luau Walk",
+    "date": "2027-04-10",
+    "startTime": "16:00",
+    "endTime": "20:00",
+    "location": "Frank Crowe Park, 640 Nevada Way, Boulder City, NV 89005 (check-in)",
+    "description": "A community event run by the Boulder City Chamber of Commerce. Check-in is from 4:00 to 5:30pm at Frank Crowe Park and the walk runs until 8:00pm. Tickets are required. Ages 21 and over with a physical ID. https://bestdamwinewalk.com/",
+    "times": "Runs until 8:00. Check in between 4:00 and 5:30. Ages 21 and over, ticket required",
+    "url": "https://bestdamwinewalk.com/",
+    "public": true,
+    "community": true
   }
 ]
