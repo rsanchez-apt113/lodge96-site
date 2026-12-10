@@ -12,7 +12,9 @@ export type Text = {
   author: string;
   year: number;
   url: string;
-  kind: "History" | "Ritual & Monitor" | "Regalia" | "Drill" | "Law";
+  kind: "History" | "Drama" | "Ritual & Monitor" | "Regalia" | "Drill" | "Law";
+  /** Cover image path, for scans that are not at the Internet Archive */
+  cover?: string;
   star?: boolean;
   /** Position in the weekly book pipeline, if the book is being published chapter by chapter */
   pipeline?: number;
@@ -23,9 +25,15 @@ export type Text = {
 };
 
 /** Cover or title-page scan saved from the Internet Archive, named by the scan's identifier. */
-export function coverOf(t: { url: string }): string | undefined {
+export function coverOf(t: { url: string; cover?: string }): string | undefined {
+  if (t.cover) return t.cover;
   const id = t.url.split("/details/")[1]?.split(/[/?#]/)[0];
   return id ? `/img/books/${id}.jpg` : undefined;
+}
+
+/** Where the scan lives, for link text. */
+export function scanHost(t: { url: string }): string {
+  return t.url.includes("hathitrust.org") ? "HathiTrust" : "the Internet Archive";
 }
 
 export const LIBRARY: Text[] = [
@@ -90,6 +98,30 @@ export const LIBRARY: Text[] = [
     why: "Primary source. Everything later written about the founding is downstream of this.",
   },
   {
+    slug: "bowers-1885",
+    title: "A History of the Order of Knights of Pythias in Indiana, with the Story of Damon and Pythias",
+    author: "Frank Bowers",
+    year: 1885,
+    url: "https://catalog.hathitrust.org/Record/008590343",
+    cover: "/img/books/bowers-1885.jpg",
+    kind: "History",
+    blurb:
+      "The story of the Order in one state, told lodge by lodge. It opens with the Declaration of Principles and the founding in Washington, then turns to Indiana's own lodges and the names of their charter members, and closes with biographical sketches of leading Indiana Knights.",
+    why: "If you had family in an Indiana lodge before 1885, look for them here. One of the sketches is of James R. Carnahan, whose own history of the Order is also in this library.",
+  },
+  {
+    slug: "banim-1821",
+    title: "Damon and Pythias: A Play in Five Acts",
+    author: "John Banim",
+    year: 1821,
+    url: "https://archive.org/details/damonpythiasplay00bani",
+    kind: "Drama",
+    star: true,
+    blurb:
+      "The play behind the Order. When Dionysius makes himself king of Syracuse, the senator Damon defies him and is condemned to die. His friend Pythias, on his own wedding day, puts on Damon's chains so that Damon can say goodbye to his wife and child. If Damon does not return in time, Pythias dies in his place.",
+    why: "Justus Rathbone built the Order around this story. Read the last act, when Damon's freed servant has killed his horse to save his life, the sun is going down and Pythias is already on the scaffold.",
+  },
+  {
     slug: "henderson-ames-1894",
     title:
       "Paraphernalia and Supplies, in Strict Accordance with Ritualistic Requirements",
@@ -152,18 +184,20 @@ export const LIBRARY: Text[] = [
 
 export const KINDS = [
   "History",
+  "Drama",
   "Ritual & Monitor",
   "Regalia",
   "Drill",
   "Law",
 ] as const;
 
-/** Other Pythian books, not yet in the library above. */
+/**
+ * Other Pythian books we have not found as a free scan (last searched December 2026: Internet Archive and Google Books).
+ * When a scan turns up, move the book into LIBRARY above.
+ */
 export const QUEUE = [
-  { order: 3, title: "Pythian History", author: "Kennedy", year: "1904", note: "A history of the Order by one of its Past Supreme Representatives, written forty years after the founding." },
-  { order: 5, title: "Damon and Pythias", author: "John Banim", year: "1821", note: "The Irish playwright's tragedy, first staged at Covent Garden in London. Rathbone saw in it the friendship he built the Order around." },
-  { order: 6, title: "History and Manual of the Colored Knights of Pythias", author: "Williams, Green and Jones", year: "1917", note: "A history and manual of the Knights of Pythias of North America, South America, Europe, Asia, Africa and Australia, written by three of its officers." },
-  { order: 7, title: "A History of the Order of Knights of Pythias in Indiana", author: "Bowers", year: "Early 1900s", note: "The story of the Order in Indiana,, the home state of James R. Carnahan." },
+  { order: 3, title: "Pythian History", author: "William D. Kennedy", year: "1904", url: "https://openlibrary.org/books/OL6941854M", note: "A 1,310-page history of the Order by a Past Supreme Representative, published in Chicago. It covers the life, death and burial of Justus Rathbone, the birth and progress of the Order, the creation of the Supreme Lodge and every Supreme Lodge convention from 1868 on. Webb quotes it in the chapters we publish here." },
+  { order: 6, title: "History and Manual of the Colored Knights of Pythias", author: "E. A. Williams, Smith W. Green and Joseph L. Jones", year: "1917", url: "https://openlibrary.org/works/OL32567797W", note: "A history and manual of the Knights of Pythias of North America, South America, Europe, Asia, Africa and Australia. It runs to 1,018 illustrated pages and was published in Nashville by the National Baptist Publishing Board." },
 ];
 
 /** A very short note on each book and the person or firm behind it, from its title page and known history. */
@@ -173,6 +207,8 @@ export const ABOUT: Record<string, string> = {
   "van-valkenburg-1877": "John Van Valkenburg was a Past Grand Chancellor and Supreme Representative. His manual, published in Philadelphia in 1877, gathers the Order's history, the lessons of each rank and forms for laying cornerstones and dedicating halls.",
   "harris-1901": "The Rev. S. L. Harris published these talks in Atlanta in 1901, with an introduction by Hamilton Douglas, Georgia's Supreme Representative. It reads the Order's lessons as a minister would.",
   "weeks-1872": "Joseph Dame Weeks wrote this only eight years after the Order was founded, which makes it one of the earliest histories of the Knights.",
+  "bowers-1885": "Frank Bowers was a Past Chancellor. The book was published in Indianapolis by Carlon & Hollenbeck and runs to 271 pages with plates. Library catalogs list printings dated 1883 and 1885. HathiTrust has two full copies, from the University of Wisconsin and the New York Public Library.",
+  "banim-1821": "John Banim was an Irish novelist and playwright, and his tragedy was first staged at Covent Garden in London in 1821. This scan is the Library of Congress copy of an 1829 Philadelphia printing, as performed at the Chestnut Street Theatre. Its title page credits Richard Sheil, a fellow Irish playwright, and the Library of Congress lists both men. It is a short read at 63 pages.",
   "henderson-ames-1894": "The Henderson-Ames Company of Kalamazoo, Michigan, made regalia for fraternal orders. Catalogue No. 42 shows what a lodge of 1894 bought to stage its ritual.",
   "cincinnati-regalia-1895": "The Cincinnati Regalia Company made lodge supplies, costumes and paraphernalia. Its secretary, Howard Douglass, was a Past Supreme Chancellor of the Order.",
   "carnahan-tactics-1883": "James R. Carnahan, later commander of the Uniform Rank, wrote this drill manual with Hamilton in 1883, when the Uniform Rank was a marching force of its own.",

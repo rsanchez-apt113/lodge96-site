@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import PageHead from "@/components/PageHead";
-import { LIBRARY, ABOUT, coverOf } from "@/lib/library";
+import { LIBRARY, ABOUT, coverOf, scanHost } from "@/lib/library";
 import { asset } from "@/lib/site";
 import { getPosts, formatDate } from "@/lib/content";
 
@@ -33,7 +33,7 @@ export default async function BookPage({ params }: { params: Promise<{ book: str
           {b.why}
         </p>
         <p>
-          <a href={b.url} target="_blank" rel="noopener noreferrer">Read the full scan free at the Internet Archive</a>
+          <a href={b.url} target="_blank" rel="noopener noreferrer">Read the full scan free at {scanHost(b)}</a>
         </p>
         {coverOf(b) && (
           // eslint-disable-next-line @next/next/no-img-element

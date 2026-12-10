@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PageHead from "@/components/PageHead";
-import { LIBRARY, KINDS, QUEUE, coverOf } from "@/lib/library";
+import { LIBRARY, KINDS, QUEUE, coverOf, scanHost } from "@/lib/library";
 import { asset } from "@/lib/site";
 import { getPosts } from "@/lib/content";
 
@@ -23,7 +23,7 @@ export default function LibraryPage() {
           scanned. Almost none of it is read today, because nobody has gathered it in one place and said what it is.
         </p>
         <p style={{ color: "var(--ink-soft)" }}>
-          Each book below is free to read. The ones marked as being published here come out one chapter a week, first
+          Each book with a cover below is free to read. The ones marked as being published here come out one chapter a week, first
           in the original wording and then retold in plain English.
         </p>
       </PageHead>
@@ -58,7 +58,7 @@ export default function LibraryPage() {
                     <p style={{ margin: "0.75rem 0 0" }}>
                       <Link href={`/library/${t.slug}/`}>About this book</Link>
                       {" · "}
-                      <a href={t.url} target="_blank" rel="noopener noreferrer">Read the scan at the Internet Archive</a>
+                      <a href={t.url} target="_blank" rel="noopener noreferrer">Read the scan at {scanHost(t)}</a>
                     </p>
                     </div>
                   </article>
@@ -72,11 +72,18 @@ export default function LibraryPage() {
           <span className="rubric rubric-red">More Pythian books</span>
           <span style={{ flex: 1, height: 1, background: "var(--rule)" }} />
         </div>
+        <p style={{ color: "var(--ink-soft)", maxWidth: "42rem" }}>
+          We have not found a free scan of these yet. If you own a copy or know of one online,{" "}
+          <Link href="/join/">please tell us</Link>.
+        </p>
         {QUEUE.map((b) => (
           <div key={b.title} style={{ padding: "1.1rem 0", borderTop: "1px solid var(--rule-soft)" }}>
             <h3 style={{ fontSize: "1.3rem" }}>{b.title}</h3>
             <p style={{ margin: "0.3rem 0 0", color: "var(--ink-soft)" }}>
               {b.author}, {b.year}. {b.note}
+            </p>
+            <p style={{ margin: "0.5rem 0 0" }}>
+              <a href={b.url} target="_blank" rel="noopener noreferrer">See the catalog record at Open Library</a>
             </p>
           </div>
         ))}
