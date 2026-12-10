@@ -1,4 +1,3 @@
-import Plate from "@/components/Plate";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SHOWS, getEpisodes, liveShows } from "@/lib/podcast";
@@ -7,7 +6,7 @@ import { getMedia } from "@/lib/media";
 export const metadata: Metadata = {
   title: "Media",
   description:
-    "Pythian media worth your time, including The Knight Life Podcast and the archives and buildings that hold what is left of the Order's past.",
+    "Pythian media worth your time, including The Knight Life Podcast and the archives and buildings that keep the Order's history.",
 };
 
 export default function MediaPage() {
@@ -38,14 +37,6 @@ export default function MediaPage() {
           Pythias alive. We are happy they exist and grateful to the people who
           made them.
         </p>
-        <Plate
-          width="44rem"
-          src="/img/pd/parade-ferndale-1896.jpg"
-          alt="A Pythian parade with horses and carriages on a small-town main street"
-          caption="A Pythian parade in Ferndale, California, on May 8, 1896."
-          credit="Public domain, Wikimedia Commons"
-          href="https://commons.wikimedia.org/wiki/File:Knights_of_Pythian_Parade_1896.jpg"
-        />
       </section>
 
       {/* ——— The Knight Life ——— */}
