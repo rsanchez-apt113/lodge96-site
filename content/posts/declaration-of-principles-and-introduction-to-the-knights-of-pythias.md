@@ -7,6 +7,7 @@ book: "webb-1910"
 part: 1
 excerpt: "How the Order explained its values and duties to members and the public more than a century ago, in the words of its Declaration of Principles."
 image: "/img/posts/declaration-of-principles.jpg"
+pair: "declaration-of-principles-and-introduction-to-the-knights-of-pythias-in-plain-english"
 ---
 
 *This article comes from a 1910 Knights of Pythias manual. It shows how our Order explained its values and duties to members and the public more than 100 years ago. While the language feels old-fashioned today, the principles of Friendship, Charity, and Benevolence remain timeless.*
