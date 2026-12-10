@@ -3,6 +3,7 @@ import { getPosts } from "@/lib/content";
 import { LIBRARY } from "@/lib/library";
 import { absolute } from "@/lib/site";
 import { getEpisodes, liveShows } from "@/lib/podcast";
+import { getMedia } from "@/lib/media";
 
 export const dynamic = "force-static";
 
@@ -15,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       { url: absolute(`/media/${s}/`) },
       ...getEpisodes(s).map((e) => ({ url: absolute(`/media/${s}/${e.slug}/`), lastModified: e.date })),
     ]),
+    ...getMedia().map((m) => ({ url: absolute(`/media/more/${m.slug}/`) })),
     ...getPosts().map((p) => ({ url: absolute(`/blog/${p.slug}/`), lastModified: p.date })),
   ];
 }

@@ -122,6 +122,8 @@ https://www.youtube.com/@TheKnightLifePodcast/videos and, if an episode is newer
 `content/podcast/knight-life/`, adds a line to `news/inbox.md`: `NEW KNIGHT LIFE EPISODE: <title> <url>`.
 
 Other shows summarized the same way (Dec 2026): `cardozo-lodge`, `historical-light`, `points-of-light` and
-`tacoma-talks`. Their transcripts live in `Desktop\Knights of Pythias\media-transcripts`, never in this repo. Links we
-point to without summarizing are the `WATCH` list in `app/media/page.tsx`. Leave out AI-narrated videos, conspiracy
+`tacoma-talks`. Their transcripts live in `Desktop\Knights of Pythias\media-transcripts`, never in this repo. Single
+items (one video, podcast episode, article, archive or building) are files in `content/media/<slug>.md` and open at
+`/media/more/<slug>/` with the video or audio embedded, our summary and a button to the original. Every card on the
+Media page opens a page here first, never an outside site. Write the summary from the transcript or the source itself. Leave out AI-narrated videos, conspiracy
 shows and ghost hunts.
