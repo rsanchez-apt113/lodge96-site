@@ -44,6 +44,14 @@ export default function Home() {
           </span>
         </div>
 
+        <Plate
+          src="/img/site/members-lodge-photo-2.jpg"
+          alt="The lodge's front window lettered Knights of Pythias, Clark County Lodge No. 96, with the F.C.B. emblem"
+          caption="Our front window on Wyoming Avenue in Boulder City."
+          credit="Clark County Lodge No. 96"
+          width="52rem"
+        />
+
         <div
           style={{
             display: "grid",
