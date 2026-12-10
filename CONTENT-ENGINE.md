@@ -100,7 +100,7 @@ The 1869 rule above applies here too.
 ## Charities
 
 `content/data/charities.json` lists the causes the lodge supports, as
-`{ "name", "url", "note" }`. The site shows them on the Our lodge page and links them
+`{ "name", "url", "note", "logo" }` (logo optional, saved in `public/img/charities/`). The site shows them on the Our lodge page and links them
 from the home page. Only the lodge adds entries. Never add one from research.
 Originals may write about these causes and link to them once they are listed.
 
