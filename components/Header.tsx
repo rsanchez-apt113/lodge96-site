@@ -7,6 +7,7 @@ const NAV = [
   { href: "/history/", label: "History" },
   { href: "/blog/", label: "Blog" },
   { href: "/library/", label: "Library" },
+  { href: "/media/", label: "Media" },
   { href: "/lodges/", label: "Find a lodge" },
   { href: "/calendar/", label: "Calendar" },
   { href: "/photos/", label: "Photos" },

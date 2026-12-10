@@ -4,11 +4,21 @@ import Plate from "@/components/Plate";
 import { getPosts } from "@/lib/content";
 import { toCard } from "@/lib/cards";
 import { getUpcoming, formatEventDate, formatTime } from "@/lib/events";
-import { LODGE, LINKS } from "@/lib/site";
+import { LODGE, LINKS, asset } from "@/lib/site";
+import { SHOWS, getEpisode, getEpisodes, liveShows, runtime, type Episode } from "@/lib/podcast";
 import { LODGES, GRAND_DOMAINS } from "@/lib/directory";
 import charities from "@/content/data/charities.json";
 
+/** Three good places to start in the Media section, as [show, episode slug]. */
+const WATCH_FIRST = [
+  ["knight-life", "episode-2-the-pythian-lodge"],
+  ["tacoma-talks", "pythian-temple-tacoma-tour"],
+  ["historical-light", "knights-of-pythias-and-freemasonry"],
+];
+
 export default function Home() {
+  const watch = WATCH_FIRST.map(([show, slug]) => getEpisode(show, slug)).filter((e): e is Episode => e !== null);
+  const episodeCount = liveShows().reduce((n, s) => n + getEpisodes(s).length, 0);
   const latest = getPosts().slice(0, 4).map(toCard);
   const upcoming = getUpcoming(3);
   const nextMeeting = upcoming.find((e) => /meeting/i.test(e.title));
@@ -137,6 +147,37 @@ export default function Home() {
           Friday, the same chapter retold in plain English.
         </p>
         <PostList posts={latest} />
+      </section>
+
+      <section className="wrap" style={{ paddingTop: "4rem" }}>
+        <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: "1rem", flexWrap: "wrap" }}>
+          <div>
+            <span className="rubric rubric-red">Pythian media</span>
+            <h2 style={{ fontSize: "2.3rem", marginTop: "0.5rem" }}>Watch and listen</h2>
+          </div>
+          <Link href="/media/">All media</Link>
+        </div>
+        <p style={{ color: "var(--ink-soft)", maxWidth: "40rem" }}>
+          There are good podcasts and videos about the Order, most of them made by Pythians. We have summarized{" "}
+          {episodeCount} so far, each with the video and time-stamped links. Here are three to start with.
+        </p>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(15rem, 1fr))", gap: "1.5rem", marginTop: "1.5rem", alignItems: "start" }}>
+          {watch.map((e) => (
+            <article key={e.slug}>
+              <Link href={`/media/${e.show}/${e.slug}/`} aria-hidden="true" tabIndex={-1}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={asset(`/img/podcast/${e.youtube}.jpg`)} alt="" loading="lazy" style={{ width: "100%", aspectRatio: "16 / 9", objectFit: "cover", display: "block" }} />
+              </Link>
+              <div className="rubric" style={{ marginTop: "0.8rem" }}>
+                {SHOWS[e.show].title}{e.duration ? ` · ${runtime(e.duration)}` : ""}
+              </div>
+              <h3 style={{ fontSize: "1.3rem", marginTop: "0.3rem" }}>
+                <Link href={`/media/${e.show}/${e.slug}/`} style={{ textDecoration: "none" }}>{e.title}</Link>
+              </h3>
+              <p style={{ margin: "0.4rem 0 0", fontSize: "0.95rem", color: "var(--ink-soft)" }}>{e.excerpt}</p>
+            </article>
+          ))}
+        </div>
       </section>
 
       <section className="wrap" style={{ paddingTop: "4rem" }}>
