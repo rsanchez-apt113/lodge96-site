@@ -34,8 +34,9 @@ export default function MediaPage() {
           className="impress d3"
           style={{ marginTop: "1.75rem", maxWidth: "38rem", fontSize: "1.2rem" }}
         >
-          There is almost no Pythian media in the world. What exists, we point to
-          here, and we are glad it exists.
+          These podcasts, videos and articles help keep the story of the Knights of
+          Pythias alive. We are happy they exist and grateful to the people who
+          made them.
         </p>
         <Plate
           width="44rem"
